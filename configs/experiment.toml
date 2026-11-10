@@ -1,0 +1,67 @@
+schema_version = 3
+study_id = "lddos-rebuild-v2"
+master_seed = 20261016
+repetitions = 10
+
+[network]
+bottleneck_mbps = 100.0
+one_way_delay_ms = 20.0
+packet_loss_pct = 0.1
+queue_limit_packets = 1000
+mtu_bytes = 1500
+
+[timing]
+warmup_s = 30.0
+measurement_s = 120.0
+cooldown_s = 5.0
+sample_interval_s = 0.05
+pre_attack_baseline_s = 20.0
+
+[traffic]
+legitimate_protocol = "tcp"
+legitimate_streams = 1
+attack_protocol = "udp"
+payload_bytes = 1400
+
+[grid]
+active_attackers = [2]
+burst_rate_pps = [5000]
+duty_cycle = [0.10]
+period_s = [0.2, 0.5, 1.0]
+randomize_phase = true
+
+[calibration]
+repetitions = 3
+bottleneck_mbps = 100.0
+one_way_delay_ms = 20.0
+packet_loss_pct = 0.0
+queue_limit_packets = 300
+tbf_burst = "64kb"
+disable_offload = true
+active_attackers = 2
+periodic_burst_rate_pps_per_attacker = 10000
+periodic_duty_cycle = 0.10
+period_s = 0.25
+constant_udp_pps_per_attacker = 1000
+randomize_phase = false
+
+[controls]
+constant_udp_pps_per_attacker = 500
+capacity_drop_mbps = 50.0
+delay_increase_ms = 50.0
+random_loss_pct = 1.0
+non_lddos_degradation = ["constant_udp", "capacity_drop", "delay_increase", "random_loss"]
+
+[forecast]
+history_s = 2.0
+horizon_s = 0.25
+target = "throughput_mbps"
+features = ["cwnd_bytes", "rtt_ms", "rttvar_ms", "retransmits_delta", "throughput_mbps"]
+
+[split]
+train_fraction = 0.70
+validation_fraction = 0.15
+test_fraction = 0.15
+group_key = "run_id"
+stratify_key = "condition_id"
+

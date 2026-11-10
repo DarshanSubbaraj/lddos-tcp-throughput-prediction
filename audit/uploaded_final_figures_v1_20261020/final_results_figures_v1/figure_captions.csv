@@ -1,0 +1,8 @@
+figure,caption
+R1_main_model_comparison,Condition-balanced treatment-period MAE and RMSE on held-out experimental conditions. Points average fitted-seed run errors before equal weighting of conditions; bars show 95% condition-bootstrap intervals.
+R2_cross_phase_generalization,Condition-balanced treatment MAE for the main split and two cross-phase evaluations. Bars denote 95% condition-bootstrap intervals. Panels contain different test conditions and therefore are not treated as paired samples.
+R3_throughput_history_ablation,Paired condition-level comparison of the TCN–BiLSTM with and without receiver-throughput history. Positive differences indicate worse error after removing the feature. The mean difference and interval are obtained from the paired condition bootstrap.
+R4_primary_model_subgroups,"Descriptive condition-balanced treatment MAE of the TCN–BiLSTM across traffic, transport, minimum-RTO, and experimental-phase subgroups. Bars are subgroup condition-bootstrap intervals; n gives the number of held-out conditions."
+R5_deterministic_forecast_traces,Observed and TCN–BiLSTM forecast traces for the lexicographically first held-out run of each traffic pattern. Predictions show the descriptive mean and range across fitted seeds; the vertical line marks the evaluation-period onset.
+S1_prediction_residual_density,Descriptive treatment-window density for the seed-mean TCN–BiLSTM prediction and residual. Windows are correlated and are not treated as independent inferential units.
+S2_primary_model_learning_curves,Training and validation Smooth-L1 loss for the five TCN–BiLSTM initialization seeds in the main protocol. Early stopping uses validation loss.

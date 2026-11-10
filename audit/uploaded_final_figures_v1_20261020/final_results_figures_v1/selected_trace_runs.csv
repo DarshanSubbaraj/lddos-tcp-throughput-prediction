@@ -1,0 +1,5 @@
+pattern,selected_run
+none,v6-s3-cu-m200-benign-r01
+constant,v6-s1-cu-m500-constant-22.4mbps-r01
+periodic,v6-s1-cu-m500-periodic-rho0.896-T500-B125.0-r01
+aperiodic,v6-s1-cu-m500-aperiodic-rho1.5-T250-B37.3-r01

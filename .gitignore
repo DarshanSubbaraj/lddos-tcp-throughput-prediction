@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.test-tmp/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Jupyter and operating-system files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local execution outputs and model artefacts
+runs/
+checkpoints/
+artifacts/models/
+artifacts/predictions/
+
+# ns-3 local build products
+ns3/build/
+ns3/cmake-cache/
+
+# Large and regenerable datasets. Only the dataset catalogue is versioned.
+data/*
+!data/README.md
+!data/final_v6_manifest.md
+
+# TeX build by-products (the source and final submitted files remain versioned)
+paper/**/*.aux
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.log
+paper/**/*.out
+paper/**/*.synctex.gz
+

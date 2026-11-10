@@ -1,0 +1,5 @@
+protocol,models,configured_neural_models,configured_seeds,test_runs,test_conditions,periods,verified_inventory_files,status
+main,10,7,5,240,24,"ALL,PRE_TREATMENT,TREATMENT",152,PASS
+s1_to_s2,6,3,5,360,36,"ALL,PRE_TREATMENT,TREATMENT",71,PASS
+s12_to_s3,6,3,5,640,64,"ALL,PRE_TREATMENT,TREATMENT",71,PASS
+no_throughput,6,3,5,240,24,"ALL,PRE_TREATMENT,TREATMENT",72,PASS

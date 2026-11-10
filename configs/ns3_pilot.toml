@@ -1,0 +1,66 @@
+[protocol]
+name = "ns3-shrew-mechanism-pilot-v4"
+schema_version = 4
+ns3_release = "3.46.1"
+repetitions = 5
+tcp_variants = ["TcpNewReno", "TcpCubic"]
+
+[network]
+bottleneck_mbps = 100.0
+bottleneck_delay_ms = 20.0
+access_mbps = 1000.0
+access_delay_ms = 1.0
+queue_packets = 300
+random_loss_pct = 0.0
+tcp_buffer_bytes = 4194304
+tcp_mss_bytes = 1448
+
+[timing]
+warmup_s = 30.0
+measurement_s = 120.0
+pre_attack_baseline_s = 20.0
+sample_interval_s = 0.05
+tcp_min_rto_s = 0.5
+tcp_start_jitter_s = 5.0
+attack_onset_jitter_s = 0.0
+
+[traffic]
+payload_bytes = 1400
+attacker_count = 2
+periodic_peak_pps_per_attacker = 10000.0
+target_average_pps_total = 2000.0
+
+[[conditions]]
+id = "benign"
+scenario_class = "benign"
+pattern = "none"
+period_s = 0.0
+duty_cycle = 0.0
+
+[[conditions]]
+id = "constant-matched"
+scenario_class = "constant_udp"
+pattern = "constant"
+period_s = 0.0
+duty_cycle = 1.0
+
+[[conditions]]
+id = "periodic-near-rto"
+scenario_class = "lddos_candidate"
+pattern = "periodic"
+period_s = 0.5
+duty_cycle = 0.1
+
+[[conditions]]
+id = "periodic-off-rto"
+scenario_class = "lddos_candidate"
+pattern = "periodic"
+period_s = 0.325
+duty_cycle = 0.1
+
+[acceptance]
+maximum_average_attack_fraction_of_bottleneck = 0.30
+average_load_relative_tolerance = 0.01
+minimum_rows_per_run = 2399
+maximum_rows_per_run = 2401
+

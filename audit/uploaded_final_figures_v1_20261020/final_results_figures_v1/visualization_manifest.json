@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-10-20T17:31:48.329748+00:00",
+  "experiment": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z",
+  "statistics_folder": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z/final_statistical_analysis_v4",
+  "statistics_manifest_sha256": "c515669556d28083301b4f2836571d02a2e8eba4a51677e998b2123bd33069d9",
+  "inference_label": "exploratory",
+  "primary_model": "tcn_bilstm",
+  "period": "TREATMENT",
+  "trace_selection_rule": "lexicographically first held-out run within each traffic pattern",
+  "trace_prediction_display": "mean and range across fitted seeds; descriptive only",
+  "figure_formats": [
+    "pdf",
+    "png"
+  ],
+  "dpi": 400,
+  "python": "3.13.16",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "inputs": {
+    "Main held-out conditions": {
+      "results_summary_sha256": "ae1458c253d20e8a4111df4dc3afadad5c4ee2fd0b79f1fd79ebf80470f6d694",
+      "condition_errors_sha256": "510c5574b202f616e527197982e93e4040e91bf61ef73ba4532a7d1988bd4c24",
+      "dataset_sha256": "ef062fc3cd7be836dc684784909b16f9a26f6ac6cede0b1e1b74ec341ad4da4b"
+    },
+    "Phase I \u2192 Phase II": {
+      "results_summary_sha256": "1fe4cf1d0e4d0523af3de8d42136dbe130d6313e693e3c2cd156a9d7aa1b9be1",
+      "condition_errors_sha256": "ecfc3465fd5de5e09bd986a5e068a4b8daebeace808b23f80a3adee258e37316",
+      "dataset_sha256": "d47598e9132f735b015422afe2c6a8ef5fb5b5bc859b701089d3317143a486a4"
+    },
+    "Phases I+II \u2192 Phase III": {
+      "results_summary_sha256": "8fe8bd7a5ffcefb662b5db37eb4d63e753946d1ebeb08fa4d6da8889f32be18b",
+      "condition_errors_sha256": "59a04006b73355530f9557a80e50a47ec2a0e2066a230553c7f861b0f8c90d94",
+      "dataset_sha256": "c37063d8ad6dfb4206a850807b2d7f1e3fd3728743637b7520ed722cb2dc99d2"
+    },
+    "No throughput history": {
+      "results_summary_sha256": "f373dd474a514a33af680e3614045495ba1fc3e5f4361c3c52937d4788dc716a",
+      "condition_errors_sha256": "6e3cf899a07174e20bbe35e43090055a0b42d87312c694f76496ad3778c7376b",
+      "dataset_sha256": "34cc020c43d55e780bb638b682590a738efe0a7b574d008f76d5a94c3d942f27"
+    }
+  }
+}

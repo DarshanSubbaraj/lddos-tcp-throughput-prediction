@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-10-20T16:55:58.743522+00:00",
+  "analysis_status": "exploratory",
+  "alpha": 0.05,
+  "n_boot": 20000,
+  "n_permutations": 100000,
+  "rng_seed": 20261020,
+  "primary_period": "TREATMENT",
+  "primary_metric": "MAE",
+  "primary_model": "tcn_bilstm",
+  "leakcheck_status": "NOT_RUN",
+  "python": "3.13.16",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "scipy": null,
+  "inputs": {
+    "main": {
+      "results_folder": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z/results_main_merged",
+      "results_summary_sha256": "ae1458c253d20e8a4111df4dc3afadad5c4ee2fd0b79f1fd79ebf80470f6d694",
+      "condition_errors_sha256": "510c5574b202f616e527197982e93e4040e91bf61ef73ba4532a7d1988bd4c24",
+      "run_splits_sha256": "b767612582b43506d449634740fdb0d36c56d96a933df4c43649b7e326f19bb3",
+      "models": [
+        "persistence",
+        "moving_avg8",
+        "ridge",
+        "cnn",
+        "lstm",
+        "bilstm",
+        "tcn",
+        "cnn_bilstm",
+        "tcn_bilstm",
+        "tcn_bilstm_attention"
+      ],
+      "neural_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "s1_to_s2": {
+      "results_folder": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z/results_s1_to_s2",
+      "results_summary_sha256": "1fe4cf1d0e4d0523af3de8d42136dbe130d6313e693e3c2cd156a9d7aa1b9be1",
+      "condition_errors_sha256": "ecfc3465fd5de5e09bd986a5e068a4b8daebeace808b23f80a3adee258e37316",
+      "run_splits_sha256": "a70de37b6b79ebf27d564bea083251d7c3beda0d5ec19c4716081daa180c418f",
+      "models": [
+        "persistence",
+        "moving_avg8",
+        "ridge",
+        "tcn",
+        "tcn_bilstm",
+        "tcn_bilstm_attention"
+      ],
+      "neural_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "s12_to_s3": {
+      "results_folder": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z/results_s12_to_s3",
+      "results_summary_sha256": "8fe8bd7a5ffcefb662b5db37eb4d63e753946d1ebeb08fa4d6da8889f32be18b",
+      "condition_errors_sha256": "59a04006b73355530f9557a80e50a47ec2a0e2066a230553c7f861b0f8c90d94",
+      "run_splits_sha256": "e507deabca55084fc0ee48f051e98e035a1b1619e7ef8377a609918964a5678b",
+      "models": [
+        "persistence",
+        "moving_avg8",
+        "ridge",
+        "tcn",
+        "tcn_bilstm",
+        "tcn_bilstm_attention"
+      ],
+      "neural_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "no_throughput": {
+      "results_folder": "/content/gdrive/MyDrive/LLDoS/experiments/real_v25_20261020T102127_684927Z/results_nothr",
+      "results_summary_sha256": "f373dd474a514a33af680e3614045495ba1fc3e5f4361c3c52937d4788dc716a",
+      "condition_errors_sha256": "6e3cf899a07174e20bbe35e43090055a0b42d87312c694f76496ad3778c7376b",
+      "run_splits_sha256": "b767612582b43506d449634740fdb0d36c56d96a933df4c43649b7e326f19bb3",
+      "models": [
+        "persistence",
+        "moving_avg8",
+        "ridge",
+        "tcn",
+        "tcn_bilstm",
+        "tcn_bilstm_attention"
+      ],
+      "neural_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

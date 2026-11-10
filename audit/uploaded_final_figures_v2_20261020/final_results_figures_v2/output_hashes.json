@@ -1,0 +1,20 @@
+{
+  "R1_main_model_comparison.pdf": "d80ac36f7808d2b0e3fef8e33013125b5ef598f276f62abbc499b51367e326d9",
+  "R1_main_model_comparison.png": "162a49b79994abbd20275f0f15649af6851a88d26fd765fb4dbbd008338c1797",
+  "R2_cross_phase_generalization.pdf": "2213d7917574543f937d24a043252e82c3424f685444985a9860e753c2920f8b",
+  "R2_cross_phase_generalization.png": "c9a3f2fa741cb6a0a4d0f564cef53266a6856e3b9a0ed9763e92b70bf7eb4b4d",
+  "R3_throughput_history_ablation.pdf": "ed862c9f7e759d945d5fb7b62f4f66aca5cbe70579c3efe6a914e641c0984e72",
+  "R3_throughput_history_ablation.png": "1bbba889163a8832514e954d19200d3bb318cd81bdd725fb2884e86644eff523",
+  "R4_primary_model_subgroups.pdf": "76ad5f7039ec4b5a3b5f8310e3e9e9cf6062bdf4f5709372d76e514885c816cc",
+  "R4_primary_model_subgroups.png": "b22a2a4401f354a68f16a98cfaadaa1bb74250711c05715e0cdd1530da0a95f9",
+  "R5_deterministic_forecast_traces.pdf": "6605b718edea5182d534cb4a242a006ff25c9e1e33ae4f985d0d5320d2a727a4",
+  "R5_deterministic_forecast_traces.png": "ea43b7851e83af5aa8a8eb8cc6d5488a02d2df1b1352af734b94f0313807896e",
+  "S1_prediction_residual_density.pdf": "90382261e82d4dcc4a80b178651ffe5611ec5b1311e20db15aa68189baa63244",
+  "S1_prediction_residual_density.png": "cbe26339a5e7172efcf41a223721f7b19400dd83d3984cc8be212fa1d2949616",
+  "S2_primary_model_learning_curves.pdf": "060bbb9b681af764e1fbc0268237bec0fd61a8d4dabb9490ced31e329ddb12ff",
+  "S2_primary_model_learning_curves.png": "69bfdf938a5c69186240e37017d34ed796fae1058d2aa831e8d14b189e4db153",
+  "figure_captions.csv": "8ba0f73955a505b9416d8738dae78813925a00dcee623bc5bfa09e35cbded4ff",
+  "selected_trace_runs.csv": "b2dcd09b53c7c0c6e326aec37b493051467774507f69b3814e21e26f1f53a273",
+  "visualization_input_audit.csv": "a3e69a4b3085beaaed4ccb5a75c04eb25687f80608f5aca1d4772e1947457837",
+  "visualization_manifest.json": "1ab23855a6ff64239b8a92897e47331dcead4a83f57d31759f04b145a09675a4"
+}

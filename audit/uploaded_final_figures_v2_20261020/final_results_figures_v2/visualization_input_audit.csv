@@ -1,0 +1,5 @@
+protocol,models,test_runs,test_conditions,verified_result_files,status
+Main held-out conditions,10,240,24,152,PASS
+Phase I → Phase II,6,360,36,71,PASS
+Phases I+II → Phase III,6,640,64,71,PASS
+No throughput history,6,240,24,72,PASS

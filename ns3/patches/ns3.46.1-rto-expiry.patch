@@ -1,0 +1,33 @@
+--- a/src/internet/model/tcp-socket-base.h
++++ b/src/internet/model/tcp-socket-base.h
+@@ -347,2 +347,5 @@
+     TracedCallback<TcpSocketState::TcpCongState_t, TcpSocketState::TcpCongState_t> m_congStateTrace;
+ 
++    /** Trace callback for a genuine retransmission timer expiry. */
++    TracedCallback<Time, uint32_t> m_rtoExpiryTrace;
++
+@@ -1338,1 +1341,2 @@
+     EventId m_retxEvent{};     //!< Retransmission event
++    uint32_t m_rtoBackoffCount{0}; //!< Consecutive retransmission timer expiries
+--- a/src/internet/model/tcp-socket-base.cc
++++ b/src/internet/model/tcp-socket-base.cc
+@@ -198,4 +198,8 @@
+             .AddTraceSource("RTO",
+                             "Retransmission timeout",
+                             MakeTraceSourceAccessor(&TcpSocketBase::m_rto),
+                             "ns3::TracedValueCallback::Time")
++            .AddTraceSource("RtoExpiry",
++                            "Genuine retransmission timer expiry",
++                            MakeTraceSourceAccessor(&TcpSocketBase::m_rtoExpiryTrace),
++                            "ns3::TracedCallback::TimeUint32")
+@@ -3580,2 +3580,3 @@
+     // Reset the data retransmission count. We got a new ACK!
+     m_dataRetrCount = m_dataRetries;
++    m_rtoBackoffCount = 0;
+@@ -3863,4 +3863,6 @@
+     {
+         return;
+     }
++    ++m_rtoBackoffCount;
++    m_rtoExpiryTrace(m_rto.Get(), m_rtoBackoffCount);
+     if (m_state == SYN_SENT)

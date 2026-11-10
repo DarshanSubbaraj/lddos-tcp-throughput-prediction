@@ -1,0 +1,125 @@
+name: lddos-pilot
+
+x-common-environment: &common-environment
+  EXPERIMENT_START_EPOCH_NS: ${EXPERIMENT_START_EPOCH_NS}
+  ATTACK_START_EPOCH_NS: ${ATTACK_START_EPOCH_NS}
+  ATTACK_END_EPOCH_NS: ${ATTACK_END_EPOCH_NS}
+  TREATMENT_START_EPOCH_NS: ${TREATMENT_START_EPOCH_NS}
+  WARMUP_S: ${WARMUP_S}
+  MEASUREMENT_S: ${MEASUREMENT_S}
+  ATTACK_DURATION_S: ${ATTACK_DURATION_S}
+  SAMPLE_INTERVAL_S: ${SAMPLE_INTERVAL_S}
+  RUN_ID: ${RUN_ID}
+  ATTEMPT_ID: ${ATTEMPT_ID}
+  BATCH_ID: ${BATCH_ID}
+  SCENARIO_CLASS: ${SCENARIO_CLASS}
+  CONDITION_ID: ${CONDITION_ID}
+  ACTIVE_ATTACKERS: ${ACTIVE_ATTACKERS}
+  BURST_RATE_PPS: ${BURST_RATE_PPS}
+  ATTACK_PERIOD_S: ${ATTACK_PERIOD_S}
+  ATTACK_DUTY_CYCLE: ${ATTACK_DUTY_CYCLE}
+  ATTACK_PAYLOAD_BYTES: ${ATTACK_PAYLOAD_BYTES}
+  TRAFFIC_PATTERN: ${TRAFFIC_PATTERN}
+  ATTACK_PHASE_S: ${ATTACK_PHASE_S}
+  PRE_ATTACK_BASELINE_S: ${PRE_ATTACK_BASELINE_S}
+  SERVER_IP: 172.29.0.10
+
+x-attacker: &attacker
+  image: lddos-rebuild-runner:local
+  cap_add: [NET_ADMIN]
+  depends_on: [bottleneck, server]
+  networks: [client_net]
+  volumes: ["../runs:/runs"]
+  entrypoint: ["/bin/sh", "-c"]
+  restart: "no"
+
+services:
+  bottleneck:
+    image: lddos-rebuild-runner:local
+    cap_add: [NET_ADMIN]
+    networks:
+      client_net: {ipv4_address: 172.28.0.2}
+      server_net: {ipv4_address: 172.29.0.2}
+    volumes: ["../runs:/runs"]
+    environment:
+      RATE: ${BOTTLENECK_RATE}
+      DELAY: ${BOTTLENECK_DELAY}
+      LOSS: ${BOTTLENECK_LOSS}
+      QUEUE_LIMIT_PACKETS: ${QUEUE_LIMIT_PACKETS}
+      TBF_BURST: ${TBF_BURST}
+      DISABLE_OFFLOAD: ${DISABLE_OFFLOAD}
+      QDISC_EVIDENCE_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/qdisc.txt
+      QDISC_POST_EVIDENCE_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/qdisc_after.txt
+    command: ["/usr/local/bin/bottleneck.sh"]
+    restart: "no"
+
+  server:
+    image: lddos-rebuild-runner:local
+    cap_add: [NET_ADMIN]
+    depends_on: [bottleneck]
+    networks:
+      server_net: {ipv4_address: 172.29.0.10}
+    volumes: ["../runs:/runs"]
+    environment:
+      <<: *common-environment
+      SERVER_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/server_summary.json
+      SERVER_INTERVALS_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/attack_received.csv
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["ip route replace 172.28.0.0/24 via 172.29.0.2 && exec tcp_server"]
+    restart: "no"
+
+  client:
+    image: lddos-rebuild-runner:local
+    cap_add: [NET_ADMIN]
+    depends_on: [bottleneck, server, attacker1, attacker2, attacker3, attacker4]
+    networks:
+      client_net: {ipv4_address: 172.28.0.10}
+    volumes: ["../runs:/runs"]
+    environment:
+      <<: *common-environment
+      RAW_CSV_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/raw.csv
+      SERVER_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/server_summary.json
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["ip route replace 172.29.0.0/24 via 172.28.0.2 && tcp_probe; status=$$?; if [ $$status -eq 0 ]; then i=0; while [ ! -s $$SERVER_SUMMARY_PATH ] && [ $$i -lt 50 ]; do sleep 0.1; i=$$((i+1)); done; [ -s $$SERVER_SUMMARY_PATH ] || exit 4; fi; exit $$status"]
+    restart: "no"
+
+  attacker1:
+    <<: *attacker
+    environment:
+      <<: *common-environment
+      ATTACKER_ID: 1
+      ATTACK_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/attacker_1.json
+    command: ["ip route replace 172.29.0.0/24 via 172.28.0.2 && exec burst_sender"]
+
+  attacker2:
+    <<: *attacker
+    environment:
+      <<: *common-environment
+      ATTACKER_ID: 2
+      ATTACK_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/attacker_2.json
+    command: ["ip route replace 172.29.0.0/24 via 172.28.0.2 && exec burst_sender"]
+
+  attacker3:
+    <<: *attacker
+    environment:
+      <<: *common-environment
+      ATTACKER_ID: 3
+      ATTACK_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/attacker_3.json
+    command: ["ip route replace 172.29.0.0/24 via 172.28.0.2 && exec burst_sender"]
+
+  attacker4:
+    <<: *attacker
+    environment:
+      <<: *common-environment
+      ATTACKER_ID: 4
+      ATTACK_SUMMARY_PATH: /runs/${BATCH_ID}/staging/${RUN_ID}/${ATTEMPT_ID}/attacker_4.json
+    command: ["ip route replace 172.29.0.0/24 via 172.28.0.2 && exec burst_sender"]
+
+networks:
+  client_net:
+    ipam:
+      config: [{subnet: 172.28.0.0/24}]
+  server_net:
+    ipam:
+      config: [{subnet: 172.29.0.0/24}]
+

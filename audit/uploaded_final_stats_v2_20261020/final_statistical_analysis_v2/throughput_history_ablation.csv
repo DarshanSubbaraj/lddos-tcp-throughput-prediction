@@ -1,0 +1,2 @@
+analysis_status,model,period,metric,n_conditions,full_feature_mean,without_throughput_mean,delta_without_minus_full,delta_ci_lo,delta_ci_hi,relative_degradation_pct,p_signflip,p_wilcoxon_sensitivity,probability_without_is_worse,ci_excludes_zero
+exploratory,tcn_bilstm,TREATMENT,MAE,24,2.672966339583333,3.048378475,0.3754121354166668,0.24227289026041676,0.5307488844791667,14.044776017463306,9.99990000099999e-06,2.2649765014648438e-06,0.9166666666666666,True

@@ -1,0 +1,15 @@
+# Keep repository text portable between Windows, WSL, Colab, and CI.
+* text=auto
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary research artefacts must not be line-ending transformed.
+*.ipynb binary
+*.pdf binary
+*.docx binary
+*.png binary

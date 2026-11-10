@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lddos-research"
+version = "0.1.0"
+description = "Leakage-resistant, reproducible LDDoS forecasting and detection experiments"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+ml = ["torch>=2.2"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+lddos-research = "lddos_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+

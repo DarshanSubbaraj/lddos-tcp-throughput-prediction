@@ -1,0 +1,2776 @@
+{
+  "batch_id": "pilot-20261017T100040Z",
+  "audit_scope": "C:\\Users\\Darsh\\.codex\\.chatgpt-projects\\g-p-6ad22a8db6688191a07f499ebc0f2687\\lddos_rebuild\\data\\canonical\\pilot-20261017T100040Z",
+  "config": "C:\\Users\\Darsh\\.codex\\.chatgpt-projects\\g-p-6ad22a8db6688191a07f499ebc0f2687\\lddos_rebuild\\configs\\experiment.toml",
+  "structural": {
+    "csv_file_count": 15,
+    "total_rows": 35955,
+    "expected_total_rows": 36000,
+    "missing_grid_points": 45,
+    "missing_grid_fraction": 0.00125,
+    "header_mismatch_files": [],
+    "utf8_bom_files": [],
+    "null_counts": {},
+    "infinite_numeric_values": 0,
+    "duplicate_run_sample_keys": 0,
+    "duplicate_full_rows": 0,
+    "zero_throughput_rows": 6,
+    "maximum_instantaneous_throughput_mbps": 145.515713485,
+    "maximum_one_second_rolling_throughput_mbps": 95.91993877409999,
+    "validation_issues": [],
+    "throughput_arithmetic_max_abs_error": 4.999947122996673e-10,
+    "timestamp_monotonic_delta_max_error_ns": 0,
+    "gaps_without_new_segment": 0,
+    "overlap_label_mismatches": 0,
+    "positive_overlap_outside_treatment": 0,
+    "unique_schema_versions": [
+      8
+    ],
+    "unique_source_tree_hashes": [
+      "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896"
+    ],
+    "unique_config_hashes": [
+      "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a"
+    ],
+    "unique_rootfs_layer_sets": 1,
+    "csv_sha256": {
+      "benign-r01.csv": "3b56cc8a7a4e46fb5751159493da0b5a703b8717a42675b4c75518f5af94430c",
+      "benign-r02.csv": "21b0f5f8d0dc7764592166f9d8ffc617c1ce63c6209ff3118db6b67b56f7b49c",
+      "benign-r03.csv": "0ab846d1fc29f295bd08aac2d76f4ebaa5e0654ee9afa12a5e1f7ac7188ee151",
+      "constant-udp-r01.csv": "38ea0fcc86231c3c7841541ca6a96f5ad423455265f58d1db9a6189f9d881ca8",
+      "constant-udp-r02.csv": "432b9a1c6e4733ca033a020422f1eb01d5dc5ed79343f38916c9c0f2b6550859",
+      "constant-udp-r03.csv": "9685f04c676b4b748e2bdb3ffc85e4a07efcd0ea3203cb5de641361239b880dc",
+      "lddos-p1000ms-r01.csv": "2e0a86807922eac1923cdbce6d337b7dca9fccbed9014c766d56935d4766c50c",
+      "lddos-p1000ms-r02.csv": "3eb9205a73b8f08ffa1fb52392c50e54b08f0e9b76d505ac6d3f1e74f0e0ab52",
+      "lddos-p1000ms-r03.csv": "b30f4147d85c11a968fc6bd7d0990cf44e55e28d3ef72c8d226d761365fc9e9c",
+      "lddos-p200ms-r01.csv": "ce68ac702bb9da4a6da86120b7a4eb231d1a0f64dfedddbe1f87ad851340c618",
+      "lddos-p200ms-r02.csv": "f5e49e73deb3708fb136c9a88c9d30107f9a35b9e341ce18e08e7162579be822",
+      "lddos-p200ms-r03.csv": "f340274126ef8cbdf0eeb1cea957f710323fcc73fb45676f6b0c3b314a474026",
+      "lddos-p500ms-r01.csv": "bd7add63b099ea24df1fce6980366994fe1867c3e73ef901e2c35c9347b0177b",
+      "lddos-p500ms-r02.csv": "2fee0de0c0405114b9d38d339ddf0824bee1b3ea7bb6bd521bd6fa5a7d682cc7",
+      "lddos-p500ms-r03.csv": "4632268cd5235026cd362542d6dabac85a4264e7f21372697f49043bdd471db2"
+    },
+    "metadata_nonconstant_within_run": {},
+    "filename_run_id_mismatches": [],
+    "runs_per_condition": {
+      "benign": 3,
+      "constant-udp": 3,
+      "lddos-p1000ms": 3,
+      "lddos-p200ms": 3,
+      "lddos-p500ms": 3
+    }
+  },
+  "labels": {
+    "rows": 35955,
+    "lddos_treatment_rows": 17943,
+    "constant_udp_treatment_rows": 5952,
+    "attack_treatment_active_rows": 23895,
+    "attack_burst_active_rows": 10543,
+    "overlap_positive_rows": 10543
+  },
+  "split": {
+    "train": {
+      "run_ids": [
+        "benign-r02",
+        "constant-udp-r03",
+        "lddos-p1000ms-r01",
+        "lddos-p200ms-r01",
+        "lddos-p500ms-r03"
+      ],
+      "run_count": 5,
+      "sequence_count": 11417,
+      "conditions": [
+        "benign",
+        "constant-udp",
+        "lddos-p1000ms",
+        "lddos-p200ms",
+        "lddos-p500ms"
+      ]
+    },
+    "validation": {
+      "run_ids": [
+        "benign-r01",
+        "constant-udp-r02",
+        "lddos-p1000ms-r03",
+        "lddos-p200ms-r03",
+        "lddos-p500ms-r02"
+      ],
+      "run_count": 5,
+      "sequence_count": 11142,
+      "conditions": [
+        "benign",
+        "constant-udp",
+        "lddos-p1000ms",
+        "lddos-p200ms",
+        "lddos-p500ms"
+      ]
+    },
+    "test": {
+      "run_ids": [
+        "benign-r03",
+        "constant-udp-r01",
+        "lddos-p1000ms-r02",
+        "lddos-p200ms-r02",
+        "lddos-p500ms-r01"
+      ],
+      "run_count": 5,
+      "sequence_count": 11416,
+      "conditions": [
+        "benign",
+        "constant-udp",
+        "lddos-p1000ms",
+        "lddos-p200ms",
+        "lddos-p500ms"
+      ]
+    }
+  },
+  "baseline_collection_order_spearman": {
+    "rho": -0.18214285714285713,
+    "p_value": 0.5158816817070392
+  },
+  "condition_summary": {
+    "benign": {
+      "runs": [
+        "benign-r01",
+        "benign-r02",
+        "benign-r03"
+      ],
+      "rows": 7189,
+      "analysis_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 45.41408281486355,
+        "sd": 6.411330969972049,
+        "min": 39.078545229077605,
+        "max": 51.89861018064707,
+        "ci95": [
+          29.487453769843157,
+          61.34071185988394
+        ]
+      },
+      "baseline_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 45.41408281486355,
+        "sd": 6.411330969972049,
+        "min": 39.078545229077605,
+        "max": 51.89861018064707,
+        "ci95": [
+          29.487453769843157,
+          61.34071185988394
+        ]
+      },
+      "treatment_vs_baseline_relative_change": {
+        "n_runs": 0,
+        "mean": null,
+        "sd": null,
+        "min": null,
+        "max": null,
+        "ci95": null
+      },
+      "later_100s_vs_first_20s_relative_change": {
+        "n_runs": 3,
+        "mean": 0.1596971716661945,
+        "sd": 0.2500143306674822,
+        "min": -0.12094125705195462,
+        "max": 0.35865698445387806,
+        "ci95": [
+          -0.4613728556229152,
+          0.7807671989553041
+        ]
+      },
+      "received_attack_pps": {
+        "n_runs": 3,
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "sender_skipped_fraction": {
+        "n_runs": 3,
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_treatment_overlap_fraction": {
+        "n_runs": 3,
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "binary_burst_active_fraction": {
+        "n_runs": 3,
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "lag1_throughput_autocorrelation": {
+        "n_runs": 3,
+        "mean": 0.8522431739516048,
+        "sd": 0.04373755795633227,
+        "min": 0.8113519098915126,
+        "max": 0.898357899628669,
+        "ci95": [
+          0.743593056812414,
+          0.9608932910907955
+        ]
+      },
+      "analysis_metrics": {
+        "throughput_mbps": {
+          "n_runs": 3,
+          "mean": 45.41408281486355,
+          "sd": 6.411330969972049,
+          "min": 39.078545229077605,
+          "max": 51.89861018064707,
+          "ci95": [
+            29.487453769843157,
+            61.34071185988394
+          ]
+        },
+        "rtt_ms": {
+          "n_runs": 3,
+          "mean": 20.582135841397662,
+          "sd": 0.1622730904013698,
+          "min": 20.47791774530271,
+          "max": 20.769102211097206,
+          "ci95": [
+            20.17902713792935,
+            20.985244544865974
+          ]
+        },
+        "rttvar_ms": {
+          "n_runs": 3,
+          "mean": 0.35853271623163835,
+          "sd": 0.05321580588901268,
+          "min": 0.3138231122236128,
+          "max": 0.4173938256153525,
+          "ci95": [
+            0.22633732596155665,
+            0.49072810650172005
+          ]
+        },
+        "cwnd_bytes": {
+          "n_runs": 3,
+          "mean": 118801.8400913459,
+          "sd": 18718.656268805094,
+          "min": 100897.26825198164,
+          "max": 138240.2035878181,
+          "ci95": [
+            72302.12014071544,
+            165301.56004197637
+          ]
+        },
+        "retransmits_delta": {
+          "n_runs": 3,
+          "mean": 0.1915431287485604,
+          "sd": 0.006039818111906395,
+          "min": 0.18481435127242388,
+          "max": 0.1964956195244055,
+          "ci95": [
+            0.17653938880466102,
+            0.20654686869245975
+          ]
+        }
+      }
+    },
+    "constant-udp": {
+      "runs": [
+        "constant-udp-r01",
+        "constant-udp-r02",
+        "constant-udp-r03"
+      ],
+      "rows": 7193,
+      "analysis_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 46.80147204276452,
+        "sd": 2.330535011426336,
+        "min": 44.135497725510604,
+        "max": 48.45199525334592,
+        "ci95": [
+          41.01210213232588,
+          52.59084195320317
+        ]
+      },
+      "baseline_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 58.35144208732472,
+        "sd": 18.55712082771085,
+        "min": 36.96735815922871,
+        "max": 70.2298437486691,
+        "ci95": [
+          12.252998417700695,
+          104.44988575694875
+        ]
+      },
+      "treatment_vs_baseline_relative_change": {
+        "n_runs": 3,
+        "mean": -0.12206182931580199,
+        "sd": 0.3604199937437566,
+        "min": -0.34958196142805964,
+        "max": 0.29349040695513734,
+        "ci95": [
+          -1.0173947278434858,
+          0.7732710692118818
+        ]
+      },
+      "later_100s_vs_first_20s_relative_change": {
+        "n_runs": 3,
+        "mean": -0.11732683413900392,
+        "sd": 0.3563051327011019,
+        "min": -0.33375467592649927,
+        "max": 0.2939095109473355,
+        "ci95": [
+          -1.002437851172017,
+          0.7677841828940091
+        ]
+      },
+      "received_attack_pps": {
+        "n_runs": 3,
+        "mean": 998.706728139,
+        "sd": 0.1584230986276734,
+        "min": 998.52410287,
+        "max": 998.807199732,
+        "ci95": [
+          998.3131833452867,
+          999.1002729327133
+        ]
+      },
+      "sender_skipped_fraction": {
+        "n_runs": 3,
+        "mean": 0.000278391831641561,
+        "sd": 0.00014095682905223802,
+        "min": 0.00013128660876590587,
+        "max": 0.0004122674710910005,
+        "ci95": [
+          -7.176434313584795e-05,
+          0.00062854800641897
+        ]
+      },
+      "mean_treatment_overlap_fraction": {
+        "n_runs": 3,
+        "mean": 0.9998698637858845,
+        "sd": 0.00016322404097275552,
+        "min": 0.99968610855,
+        "max": 0.9999980401299094,
+        "ci95": [
+          0.9994643927902398,
+          1.0002753347815292
+        ]
+      },
+      "binary_burst_active_fraction": {
+        "n_runs": 3,
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "lag1_throughput_autocorrelation": {
+        "n_runs": 3,
+        "mean": 0.8479482741528165,
+        "sd": 0.04521012579435353,
+        "min": 0.798695810184143,
+        "max": 0.8875612192224887,
+        "ci95": [
+          0.7356400957140865,
+          0.9602564525915465
+        ]
+      },
+      "analysis_metrics": {
+        "throughput_mbps": {
+          "n_runs": 3,
+          "mean": 46.80147204276452,
+          "sd": 2.330535011426336,
+          "min": 44.135497725510604,
+          "max": 48.45199525334592,
+          "ci95": [
+            41.01210213232588,
+            52.59084195320317
+          ]
+        },
+        "rtt_ms": {
+          "n_runs": 3,
+          "mean": 20.515582727069283,
+          "sd": 0.15445893306154165,
+          "min": 20.417767371601208,
+          "max": 20.693647979797976,
+          "ci95": [
+            20.13188546653439,
+            20.899279987604178
+          ]
+        },
+        "rttvar_ms": {
+          "n_runs": 3,
+          "mean": 0.2226691776780901,
+          "sd": 0.008724905773806272,
+          "min": 0.21535599194360525,
+          "max": 0.23232676767676771,
+          "ci95": [
+            0.20099531021390976,
+            0.24434304514227045
+          ]
+        },
+        "cwnd_bytes": {
+          "n_runs": 3,
+          "mean": 122690.10552249585,
+          "sd": 4659.4606421874505,
+          "min": 117462.78383838384,
+          "max": 126406.90030211481,
+          "ci95": [
+            111115.36362482159,
+            134264.84742017012
+          ]
+        },
+        "retransmits_delta": {
+          "n_runs": 3,
+          "mean": 0.2034656738584231,
+          "sd": 0.004004744959667027,
+          "min": 0.20090634441087613,
+          "max": 0.2080808080808081,
+          "ci95": [
+            0.1935173358781722,
+            0.213414011838674
+          ]
+        }
+      }
+    },
+    "lddos-p1000ms": {
+      "runs": [
+        "lddos-p1000ms-r01",
+        "lddos-p1000ms-r02",
+        "lddos-p1000ms-r03"
+      ],
+      "rows": 7195,
+      "analysis_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 46.24884399599359,
+        "sd": 4.1906897291597485,
+        "min": 41.83619637025716,
+        "max": 50.175134699356214,
+        "ci95": [
+          35.83859360154308,
+          56.659094390444096
+        ]
+      },
+      "baseline_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 44.554815678617125,
+        "sd": 15.592551667390193,
+        "min": 29.365158340407863,
+        "max": 60.52122723037136,
+        "ci95": [
+          5.82077005923766,
+          83.28886129799659
+        ]
+      },
+      "treatment_vs_baseline_relative_change": {
+        "n_runs": 3,
+        "mean": 0.11434169049579411,
+        "sd": 0.327397385273943,
+        "min": -0.2277882809535253,
+        "max": 0.42468826100925716,
+        "ci95": [
+          -0.6989585009916599,
+          0.9276418819832482
+        ]
+      },
+      "later_100s_vs_first_20s_relative_change": {
+        "n_runs": 3,
+        "mean": 0.1182343355454255,
+        "sd": 0.31937034468384473,
+        "min": -0.21404120806169677,
+        "max": 0.4229078045678671,
+        "ci95": [
+          -0.6751255816984147,
+          0.9115942527892658
+        ]
+      },
+      "received_attack_pps": {
+        "n_runs": 3,
+        "mean": 958.685171318,
+        "sd": 21.751577266451044,
+        "min": 937.28627941,
+        "max": 980.773062399,
+        "ci95": [
+          904.6512579403578,
+          1012.7190846956422
+        ]
+      },
+      "sender_skipped_fraction": {
+        "n_runs": 3,
+        "mean": 0.0429,
+        "sd": 0.022530521520817047,
+        "min": 0.01898,
+        "max": 0.06372,
+        "ci95": [
+          -0.013068918175264024,
+          0.09886891817526403
+        ]
+      },
+      "mean_treatment_overlap_fraction": {
+        "n_runs": 3,
+        "mean": 0.10027777199122545,
+        "sd": 0.0003500153581882749,
+        "min": 0.0999672486494224,
+        "max": 0.10065706980120785,
+        "ci95": [
+          0.09940828564025815,
+          0.10114725834219275
+        ]
+      },
+      "binary_burst_active_fraction": {
+        "n_runs": 3,
+        "mean": 0.15048592374181166,
+        "sd": 0.0004335911671983163,
+        "min": 0.15017579105976897,
+        "max": 0.1509813789632612,
+        "ci95": [
+          0.14940882357189247,
+          0.15156302391173085
+        ]
+      },
+      "lag1_throughput_autocorrelation": {
+        "n_runs": 3,
+        "mean": 0.8184699389780993,
+        "sd": 0.029260037809968262,
+        "min": 0.7879254721114948,
+        "max": 0.8462492292401261,
+        "ci95": [
+          0.7457839756071166,
+          0.8911559023490819
+        ]
+      },
+      "analysis_metrics": {
+        "throughput_mbps": {
+          "n_runs": 3,
+          "mean": 46.24884399599359,
+          "sd": 4.1906897291597485,
+          "min": 41.83619637025716,
+          "max": 50.175134699356214,
+          "ci95": [
+            35.83859360154308,
+            56.659094390444096
+          ]
+        },
+        "rtt_ms": {
+          "n_runs": 3,
+          "mean": 23.17773272592291,
+          "sd": 0.3355816631786175,
+          "min": 22.90693319939729,
+          "max": 23.553165330661322,
+          "ci95": [
+            22.344101661049006,
+            24.01136379079681
+          ]
+        },
+        "rttvar_ms": {
+          "n_runs": 3,
+          "mean": 0.8638969310931293,
+          "sd": 0.04286498600445633,
+          "min": 0.816696634856856,
+          "max": 0.9004008016032065,
+          "ci95": [
+            0.7574144028458092,
+            0.9703794593404493
+          ]
+        },
+        "cwnd_bytes": {
+          "n_runs": 3,
+          "mean": 130560.27883379576,
+          "sd": 12890.268613663351,
+          "min": 117272.0,
+          "max": 143011.7635270541,
+          "ci95": [
+            98539.07645600298,
+            162581.48121158854
+          ]
+        },
+        "retransmits_delta": {
+          "n_runs": 3,
+          "mean": 0.17692653587325788,
+          "sd": 0.005146467705446035,
+          "min": 0.1737820190858865,
+          "max": 0.18286573146292584,
+          "ci95": [
+            0.1641420013638542,
+            0.18971107038266155
+          ]
+        }
+      }
+    },
+    "lddos-p200ms": {
+      "runs": [
+        "lddos-p200ms-r01",
+        "lddos-p200ms-r02",
+        "lddos-p200ms-r03"
+      ],
+      "rows": 7187,
+      "analysis_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 47.7442645272827,
+        "sd": 5.410658189054477,
+        "min": 42.36420100851502,
+        "max": 53.18500700197288,
+        "ci95": [
+          34.30344447446173,
+          61.18508458010368
+        ]
+      },
+      "baseline_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 45.489889192098325,
+        "sd": 8.831506411556662,
+        "min": 40.14889936256675,
+        "max": 55.683739490467666,
+        "ci95": [
+          23.55121106358559,
+          67.42856732061105
+        ]
+      },
+      "treatment_vs_baseline_relative_change": {
+        "n_runs": 3,
+        "mean": 0.061235287267670364,
+        "sd": 0.10926403846044754,
+        "min": -0.04487364734048687,
+        "max": 0.17340236403815232,
+        "ci95": [
+          -0.21019163121006584,
+          0.33266220574540656
+        ]
+      },
+      "later_100s_vs_first_20s_relative_change": {
+        "n_runs": 3,
+        "mean": 0.06332332811105572,
+        "sd": 0.11189860286432692,
+        "min": -0.04427957198596922,
+        "max": 0.17907241121379072,
+        "ci95": [
+          -0.2146482111563922,
+          0.3412948673785037
+        ]
+      },
+      "received_attack_pps": {
+        "n_runs": 3,
+        "mean": 994.3387492546667,
+        "sd": 1.3572458420911822,
+        "min": 993.019765762,
+        "max": 995.73126773,
+        "ci95": [
+          990.9671636742116,
+          997.7103348351218
+        ]
+      },
+      "sender_skipped_fraction": {
+        "n_runs": 3,
+        "mean": 0.0055493539451464124,
+        "sd": 0.0017580235486836379,
+        "min": 0.00352,
+        "max": 0.006608061835439236,
+        "ci95": [
+          0.0011821813497162456,
+          0.009916526540576578
+        ]
+      },
+      "mean_treatment_overlap_fraction": {
+        "n_runs": 3,
+        "mean": 0.09999549052900798,
+        "sd": 9.614545851793266e-05,
+        "min": 0.09988729563586138,
+        "max": 0.10007113671142284,
+        "ci95": [
+          0.09975665196969005,
+          0.10023432908832591
+        ]
+      },
+      "binary_burst_active_fraction": {
+        "n_runs": 3,
+        "mean": 0.41658295663820527,
+        "sd": 0.14426512693067778,
+        "min": 0.25,
+        "max": 0.5,
+        "ci95": [
+          0.05820851433926044,
+          0.7749573989371501
+        ]
+      },
+      "lag1_throughput_autocorrelation": {
+        "n_runs": 3,
+        "mean": 0.7829970898009971,
+        "sd": 0.03584802690955329,
+        "min": 0.7539105070624442,
+        "max": 0.8230464404847393,
+        "ci95": [
+          0.6939456542631351,
+          0.8720485253388591
+        ]
+      },
+      "analysis_metrics": {
+        "throughput_mbps": {
+          "n_runs": 3,
+          "mean": 47.7442645272827,
+          "sd": 5.410658189054477,
+          "min": 42.36420100851502,
+          "max": 53.18500700197288,
+          "ci95": [
+            34.30344447446173,
+            61.18508458010368
+          ]
+        },
+        "rtt_ms": {
+          "n_runs": 3,
+          "mean": 21.157561023014633,
+          "sd": 0.5421859753514402,
+          "min": 20.677404809619237,
+          "max": 21.745566047212456,
+          "ci95": [
+            19.810696394861985,
+            22.50442565116728
+          ]
+        },
+        "rttvar_ms": {
+          "n_runs": 3,
+          "mean": 0.6832151476711812,
+          "sd": 0.24402447672614933,
+          "min": 0.4552074148296593,
+          "max": 0.9405971873430437,
+          "ci95": [
+            0.07702474244561286,
+            1.2894055528967496
+          ]
+        },
+        "cwnd_bytes": {
+          "n_runs": 3,
+          "mean": 129123.2316300025,
+          "sd": 16783.77458821949,
+          "min": 113112.13613613613,
+          "max": 146585.45454545456,
+          "ci95": [
+            87430.02422988959,
+            170816.4390301154
+          ]
+        },
+        "retransmits_delta": {
+          "n_runs": 3,
+          "mean": 0.19080297575593877,
+          "sd": 0.008074938525355861,
+          "min": 0.18232044198895028,
+          "max": 0.19839679358717435,
+          "ci95": [
+            0.17074371644503666,
+            0.21086223506684088
+          ]
+        }
+      }
+    },
+    "lddos-p500ms": {
+      "runs": [
+        "lddos-p500ms-r01",
+        "lddos-p500ms-r02",
+        "lddos-p500ms-r03"
+      ],
+      "rows": 7191,
+      "analysis_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 42.95072602129543,
+        "sd": 3.060824763819387,
+        "min": 40.337673878390056,
+        "max": 46.318226888482705,
+        "ci95": [
+          35.347215796432394,
+          50.55423624615847
+        ]
+      },
+      "baseline_throughput_mbps": {
+        "n_runs": 3,
+        "mean": 45.80332524911864,
+        "sd": 13.575237481981842,
+        "min": 36.59131589144169,
+        "max": 61.393010339720696,
+        "ci95": [
+          12.080565874160953,
+          79.52608462407633
+        ]
+      },
+      "treatment_vs_baseline_relative_change": {
+        "n_runs": 3,
+        "mean": -0.007909178573685912,
+        "sd": 0.29050237678966995,
+        "min": -0.31268597086999445,
+        "max": 0.26582566819675474,
+        "ci95": [
+          -0.7295570881100087,
+          0.713738730962637
+        ]
+      },
+      "later_100s_vs_first_20s_relative_change": {
+        "n_runs": 3,
+        "mean": -0.006721673355272999,
+        "sd": 0.2906306147414113,
+        "min": -0.3115032953881937,
+        "max": 0.26731319373548557,
+        "ci95": [
+          -0.7286881436235941,
+          0.7152447969130482
+        ]
+      },
+      "received_attack_pps": {
+        "n_runs": 3,
+        "mean": 981.9056795963334,
+        "sd": 18.317890239292574,
+        "min": 960.775091274,
+        "max": 993.288763879,
+        "ci95": [
+          936.4015176532034,
+          1027.4098415394633
+        ]
+      },
+      "sender_skipped_fraction": {
+        "n_runs": 3,
+        "mean": 0.018289999999999997,
+        "sd": 0.01734855613588635,
+        "min": 0.00767,
+        "max": 0.03831,
+        "ci95": [
+          -0.024806202541572866,
+          0.06138620254157286
+        ]
+      },
+      "mean_treatment_overlap_fraction": {
+        "n_runs": 3,
+        "mean": 0.10016065938557762,
+        "sd": 0.0001777531498054439,
+        "min": 0.09995847568473895,
+        "max": 0.1002923697859649,
+        "ci95": [
+          0.09971909608276351,
+          0.10060222268839174
+        ]
+      },
+      "binary_burst_active_fraction": {
+        "n_runs": 3,
+        "mean": 0.2003676362093744,
+        "sd": 0.00011571626445204602,
+        "min": 0.200300450676014,
+        "max": 0.20050125313283207,
+        "ci95": [
+          0.2000801810729862,
+          0.2006550913457626
+        ]
+      },
+      "lag1_throughput_autocorrelation": {
+        "n_runs": 3,
+        "mean": 0.7372723763218897,
+        "sd": 0.04936286398040992,
+        "min": 0.6829558467619522,
+        "max": 0.7793965457778805,
+        "ci95": [
+          0.6146482243481514,
+          0.859896528295628
+        ]
+      },
+      "analysis_metrics": {
+        "throughput_mbps": {
+          "n_runs": 3,
+          "mean": 42.95072602129543,
+          "sd": 3.060824763819387,
+          "min": 40.337673878390056,
+          "max": 46.318226888482705,
+          "ci95": [
+            35.347215796432394,
+            50.55423624615847
+          ]
+        },
+        "rtt_ms": {
+          "n_runs": 3,
+          "mean": 21.919696374746014,
+          "sd": 0.19953885719965256,
+          "min": 21.701686746987953,
+          "max": 22.093273684210526,
+          "ci95": [
+            21.424014374616792,
+            22.415378374875235
+          ]
+        },
+        "rttvar_ms": {
+          "n_runs": 3,
+          "mean": 0.814192442283797,
+          "sd": 0.11772054518450323,
+          "min": 0.7043890562248997,
+          "max": 0.9384882205513784,
+          "ci95": [
+            0.5217583965431638,
+            1.10662648802443
+          ]
+        },
+        "cwnd_bytes": {
+          "n_runs": 3,
+          "mean": 118765.66028864334,
+          "sd": 9586.458307950712,
+          "min": 110164.30522088353,
+          "max": 129100.63157894737,
+          "ci95": [
+            94951.57768374072,
+            142579.74289354595
+          ]
+        },
+        "retransmits_delta": {
+          "n_runs": 3,
+          "mean": 0.18214478364182948,
+          "sd": 0.012827219966233502,
+          "min": 0.17293233082706766,
+          "max": 0.19679519278918378,
+          "ci95": [
+            0.15028020278679205,
+            0.21400936449686692
+          ]
+        }
+      }
+    }
+  },
+  "condition_effects_vs_benign": {
+    "benign": {
+      "difference_from_benign_mbps": 0.0,
+      "relative_difference_from_benign": 0.0,
+      "pilot_pooled_run_sd_mbps": 6.411330969972049,
+      "approx_min_detectable_difference_mbps_at_n10_per_group_80pct_power": 8.494676251626936
+    },
+    "constant-udp": {
+      "difference_from_benign_mbps": 1.3873892279009752,
+      "relative_difference_from_benign": 0.030549757738295606,
+      "pilot_pooled_run_sd_mbps": 4.82372046484903,
+      "approx_min_detectable_difference_mbps_at_n10_per_group_80pct_power": 6.391175852432798
+    },
+    "lddos-p1000ms": {
+      "difference_from_benign_mbps": 0.834761181130041,
+      "relative_difference_from_benign": 0.01838110844455572,
+      "pilot_pooled_run_sd_mbps": 5.416043076481563,
+      "approx_min_detectable_difference_mbps_at_n10_per_group_80pct_power": 7.175972152281042
+    },
+    "lddos-p200ms": {
+      "difference_from_benign_mbps": 2.3301817124191544,
+      "relative_difference_from_benign": 0.05130967241854129,
+      "pilot_pooled_run_sd_mbps": 5.932132282969801,
+      "approx_min_detectable_difference_mbps_at_n10_per_group_80pct_power": 7.859763200755917
+    },
+    "lddos-p500ms": {
+      "difference_from_benign_mbps": -2.463356793568117,
+      "relative_difference_from_benign": -0.05424213461736778,
+      "pilot_pooled_run_sd_mbps": 5.0236347917286315,
+      "approx_min_detectable_difference_mbps_at_n10_per_group_80pct_power": 6.656051818571157
+    }
+  },
+  "periodic_lag_results": [
+    {
+      "run_id": "lddos-p1000ms-r01",
+      "condition_id": "lddos-p1000ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.3464932727448384
+    },
+    {
+      "run_id": "lddos-p1000ms-r02",
+      "condition_id": "lddos-p1000ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.4524545773664748
+    },
+    {
+      "run_id": "lddos-p1000ms-r03",
+      "condition_id": "lddos-p1000ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.4478718802268379
+    },
+    {
+      "run_id": "lddos-p200ms-r01",
+      "condition_id": "lddos-p200ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.21452709053052593
+    },
+    {
+      "run_id": "lddos-p200ms-r02",
+      "condition_id": "lddos-p200ms",
+      "strongest_negative_lag_samples": 8,
+      "strongest_negative_lag_ms": 400.0,
+      "correlation": -0.10526035005218386
+    },
+    {
+      "run_id": "lddos-p200ms-r03",
+      "condition_id": "lddos-p200ms",
+      "strongest_negative_lag_samples": 0,
+      "strongest_negative_lag_ms": 0.0,
+      "correlation": -0.18139023269012833
+    },
+    {
+      "run_id": "lddos-p500ms-r01",
+      "condition_id": "lddos-p500ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.30539350701821255
+    },
+    {
+      "run_id": "lddos-p500ms-r02",
+      "condition_id": "lddos-p500ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.3435027014787532
+    },
+    {
+      "run_id": "lddos-p500ms-r03",
+      "condition_id": "lddos-p500ms",
+      "strongest_negative_lag_samples": 1,
+      "strongest_negative_lag_ms": 50.0,
+      "correlation": -0.30566719298901984
+    }
+  ],
+  "sensor_spearman_correlation": {
+    "cwnd_bytes": {
+      "cwnd_bytes": 1.0,
+      "rtt_ms": -0.031173,
+      "rttvar_ms": -0.067758,
+      "retransmits_delta": -0.151604,
+      "throughput_mbps": 0.9082
+    },
+    "rtt_ms": {
+      "cwnd_bytes": -0.031173,
+      "rtt_ms": 1.0,
+      "rttvar_ms": 0.833953,
+      "retransmits_delta": 0.208425,
+      "throughput_mbps": -0.144811
+    },
+    "rttvar_ms": {
+      "cwnd_bytes": -0.067758,
+      "rtt_ms": 0.833953,
+      "rttvar_ms": 1.0,
+      "retransmits_delta": 0.240433,
+      "throughput_mbps": -0.171392
+    },
+    "retransmits_delta": {
+      "cwnd_bytes": -0.151604,
+      "rtt_ms": 0.208425,
+      "rttvar_ms": 0.240433,
+      "retransmits_delta": 1.0,
+      "throughput_mbps": -0.126482
+    },
+    "throughput_mbps": {
+      "cwnd_bytes": 0.9082,
+      "rtt_ms": -0.144811,
+      "rttvar_ms": -0.171392,
+      "retransmits_delta": -0.126482,
+      "throughput_mbps": 1.0
+    }
+  },
+  "transient_signal_summary": {
+    "periodic_burst_vs_interburst_throughput_difference_mbps": {
+      "lddos-p1000ms-r01": -18.92275819324468,
+      "lddos-p1000ms-r02": -20.105307304795538,
+      "lddos-p1000ms-r03": -24.3065118639672,
+      "lddos-p200ms-r01": 3.574256458066138,
+      "lddos-p200ms-r02": -2.9179306578208184,
+      "lddos-p200ms-r03": -5.535537167809089,
+      "lddos-p500ms-r01": -3.8267525075133335,
+      "lddos-p500ms-r02": -11.16726049840241,
+      "lddos-p500ms-r03": -12.16000506105243
+    },
+    "periodic_strongest_negative_lag": [
+      {
+        "run_id": "lddos-p1000ms-r01",
+        "condition_id": "lddos-p1000ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.3464932727448384
+      },
+      {
+        "run_id": "lddos-p1000ms-r02",
+        "condition_id": "lddos-p1000ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.4524545773664748
+      },
+      {
+        "run_id": "lddos-p1000ms-r03",
+        "condition_id": "lddos-p1000ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.4478718802268379
+      },
+      {
+        "run_id": "lddos-p200ms-r01",
+        "condition_id": "lddos-p200ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.21452709053052593
+      },
+      {
+        "run_id": "lddos-p200ms-r02",
+        "condition_id": "lddos-p200ms",
+        "strongest_negative_lag_samples": 8,
+        "strongest_negative_lag_ms": 400.0,
+        "correlation": -0.10526035005218386
+      },
+      {
+        "run_id": "lddos-p200ms-r03",
+        "condition_id": "lddos-p200ms",
+        "strongest_negative_lag_samples": 0,
+        "strongest_negative_lag_ms": 0.0,
+        "correlation": -0.18139023269012833
+      },
+      {
+        "run_id": "lddos-p500ms-r01",
+        "condition_id": "lddos-p500ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.30539350701821255
+      },
+      {
+        "run_id": "lddos-p500ms-r02",
+        "condition_id": "lddos-p500ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.3435027014787532
+      },
+      {
+        "run_id": "lddos-p500ms-r03",
+        "condition_id": "lddos-p500ms",
+        "strongest_negative_lag_samples": 1,
+        "strongest_negative_lag_ms": 50.0,
+        "correlation": -0.30566719298901984
+      }
+    ]
+  },
+  "per_run": [
+    {
+      "run_id": "benign-r01",
+      "condition_id": "benign",
+      "scenario_class": "benign",
+      "collection_order": 11,
+      "rows": 2395,
+      "expected_rows": 2400,
+      "missing_grid_points": 5,
+      "segment_count": 5,
+      "sample_index_gap_count": 4,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999733960175945e-10,
+      "elapsed_min_s": 0.032136425,
+      "elapsed_max_s": 0.066791417,
+      "baseline_rows": 2395,
+      "treatment_rows": 0,
+      "first_treatment_sample_index": null,
+      "baseline_throughput_mbps": 45.26509303486597,
+      "treatment_throughput_mbps": null,
+      "treatment_vs_baseline_relative_change": null,
+      "first_20s_throughput_mbps": 34.848634722265665,
+      "later_100s_throughput_mbps": 47.347340964088175,
+      "later_100s_vs_first_20s_relative_change": 0.35865698445387806,
+      "mean_treatment_overlap_fraction": 0.0,
+      "binary_burst_active_fraction": 0.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.8470197123346327,
+      "approximate_effective_rows": 198.36701607014288,
+      "expected_attack_pps": 0.0,
+      "sender_attack_pps": 0.0,
+      "received_attack_pps": 0.0,
+      "attack_delivery_ratio": null,
+      "sender_skipped_packets": 0,
+      "sender_scheduled_packets": 0,
+      "sender_skipped_fraction": 0.0,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 45.26509303486597,
+          "sd": 20.019732762285578,
+          "median": 42.625915384,
+          "p05": 18.0800247136,
+          "p95": 83.4835726292,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.47791774530271,
+          "sd": 0.5385288310942379,
+          "median": 20.322,
+          "p05": 20.166,
+          "p95": 21.3966,
+          "robust_outliers_abs_z_gt_5": 178
+        },
+        "rttvar_ms": {
+          "mean": 0.3443812108559499,
+          "sd": 0.6504012298552306,
+          "median": 0.107,
+          "p05": 0.029,
+          "p95": 1.7564999999999904,
+          "robust_outliers_abs_z_gt_5": 331
+        },
+        "cwnd_bytes": {
+          "mean": 117268.048434238,
+          "sd": 51271.88912318304,
+          "median": 108600.0,
+          "p05": 47784.0,
+          "p95": 214304.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.19331941544885178,
+          "sd": 0.9719312846896061,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.29999999999972715,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "benign-r02",
+      "condition_id": "benign",
+      "scenario_class": "benign",
+      "collection_order": 8,
+      "rows": 2397,
+      "expected_rows": 2400,
+      "missing_grid_points": 3,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.997353642011149e-10,
+      "elapsed_min_s": 0.044395266,
+      "elapsed_max_s": 0.070843821,
+      "baseline_rows": 2397,
+      "treatment_rows": 0,
+      "first_treatment_sample_index": null,
+      "baseline_throughput_mbps": 51.89861018064707,
+      "treatment_throughput_mbps": null,
+      "treatment_vs_baseline_relative_change": null,
+      "first_20s_throughput_mbps": 43.209372212395,
+      "later_100s_throughput_mbps": 53.639068461719084,
+      "later_100s_vs_first_20s_relative_change": 0.24137578759666006,
+      "mean_treatment_overlap_fraction": 0.0,
+      "binary_burst_active_fraction": 0.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.898357899628669,
+      "approximate_effective_rows": 128.34045394587463,
+      "expected_attack_pps": 0.0,
+      "sender_attack_pps": 0.0,
+      "received_attack_pps": 0.0,
+      "attack_delivery_ratio": null,
+      "sender_skipped_packets": 0,
+      "sender_scheduled_packets": 0,
+      "sender_skipped_fraction": 0.0,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 51.89861018064707,
+          "sd": 24.84329619839754,
+          "median": 49.544975261,
+          "p05": 17.771292778,
+          "p95": 95.885877856,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.769102211097206,
+          "sd": 1.4207809583824387,
+          "median": 20.348,
+          "p05": 20.180600000000002,
+          "p95": 22.8702,
+          "robust_outliers_abs_z_gt_5": 284
+        },
+        "rttvar_ms": {
+          "mean": 0.3138231122236128,
+          "sd": 0.5989168928078786,
+          "median": 0.106,
+          "p05": 0.026,
+          "p95": 1.6029999999999955,
+          "robust_outliers_abs_z_gt_5": 285
+        },
+        "cwnd_bytes": {
+          "mean": 138240.2035878181,
+          "sd": 71949.89648001178,
+          "median": 127424.0,
+          "p05": 47784.0,
+          "p95": 276857.59999999974,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.18481435127242388,
+          "sd": 0.9884827673239727,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "benign-r03",
+      "condition_id": "benign",
+      "scenario_class": "benign",
+      "collection_order": 10,
+      "rows": 2397,
+      "expected_rows": 2400,
+      "missing_grid_points": 3,
+      "segment_count": 3,
+      "sample_index_gap_count": 2,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.998526037525153e-10,
+      "elapsed_min_s": 0.028689327,
+      "elapsed_max_s": 0.055483623,
+      "baseline_rows": 2397,
+      "treatment_rows": 0,
+      "first_treatment_sample_index": null,
+      "baseline_throughput_mbps": 39.078545229077605,
+      "treatment_throughput_mbps": null,
+      "treatment_vs_baseline_relative_change": null,
+      "first_20s_throughput_mbps": 43.45726216750249,
+      "later_100s_throughput_mbps": 38.20148625292839,
+      "later_100s_vs_first_20s_relative_change": -0.12094125705195462,
+      "mean_treatment_overlap_fraction": 0.0,
+      "binary_burst_active_fraction": 0.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.8113519098915126,
+      "approximate_effective_rows": 249.64197708943664,
+      "expected_attack_pps": 0.0,
+      "sender_attack_pps": 0.0,
+      "received_attack_pps": 0.0,
+      "attack_delivery_ratio": null,
+      "sender_skipped_packets": 0,
+      "sender_scheduled_packets": 0,
+      "sender_skipped_fraction": 0.0,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 39.078545229077605,
+          "sd": 18.67106791473737,
+          "median": 35.887640059,
+          "p05": 14.057656170600003,
+          "p95": 72.25746566139998,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.499387567793075,
+          "sd": 0.46672602673912766,
+          "median": 20.351,
+          "p05": 20.171,
+          "p95": 21.368199999999998,
+          "robust_outliers_abs_z_gt_5": 148
+        },
+        "rttvar_ms": {
+          "mean": 0.4173938256153525,
+          "sd": 0.7576278054435612,
+          "median": 0.127,
+          "p05": 0.036,
+          "p95": 1.955199999999998,
+          "robust_outliers_abs_z_gt_5": 377
+        },
+        "cwnd_bytes": {
+          "mean": 100897.26825198164,
+          "sd": 46867.48367952952,
+          "median": 94120.0,
+          "p05": 39096.0,
+          "p95": 182737.59999999974,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.1964956195244055,
+          "sd": 0.888728003257817,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 2.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "constant-udp-r01",
+      "condition_id": "constant-udp",
+      "scenario_class": "constant_udp",
+      "collection_order": 5,
+      "rows": 2399,
+      "expected_rows": 2400,
+      "missing_grid_points": 1,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999947122996673e-10,
+      "elapsed_min_s": 0.029939617,
+      "elapsed_max_s": 0.062053071,
+      "baseline_rows": 419,
+      "treatment_rows": 1980,
+      "first_treatment_sample_index": 419,
+      "baseline_throughput_mbps": 67.85712435407638,
+      "treatment_throughput_mbps": 44.135497725510604,
+      "treatment_vs_baseline_relative_change": -0.34958196142805964,
+      "first_20s_throughput_mbps": 66.877692918565,
+      "later_100s_throughput_mbps": 44.55695019181741,
+      "later_100s_vs_first_20s_relative_change": -0.33375467592649927,
+      "mean_treatment_overlap_fraction": 0.99968610855,
+      "binary_burst_active_fraction": 1.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.8575877930518176,
+      "approximate_effective_rows": 151.79695453001682,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 999.8795824209999,
+      "received_attack_pps": 998.788881815,
+      "attack_delivery_ratio": 0.9989091680386561,
+      "sender_skipped_packets": 13,
+      "sender_scheduled_packets": 99020,
+      "sender_skipped_fraction": 0.00013128660876590587,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 44.135497725510604,
+          "sd": 18.26797056086387,
+          "median": 41.773843614499995,
+          "p05": 18.0573243739,
+          "p95": 84.46915020705,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.693647979797976,
+          "sd": 1.424247846786598,
+          "median": 20.3,
+          "p05": 20.19395,
+          "p95": 22.59105,
+          "robust_outliers_abs_z_gt_5": 218
+        },
+        "rttvar_ms": {
+          "mean": 0.23232676767676771,
+          "sd": 0.41627366760005025,
+          "median": 0.096,
+          "p05": 0.03,
+          "p95": 0.9254999999999995,
+          "robust_outliers_abs_z_gt_5": 215
+        },
+        "cwnd_bytes": {
+          "mean": 117462.78383838384,
+          "sd": 55356.088229320274,
+          "median": 108600.0,
+          "p05": 49232.0,
+          "p95": 243336.39999999994,
+          "robust_outliers_abs_z_gt_5": 22
+        },
+        "retransmits_delta": {
+          "mean": 0.2080808080808081,
+          "sd": 0.9705805650144572,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 1.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "constant-udp-r02",
+      "condition_id": "constant-udp",
+      "scenario_class": "constant_udp",
+      "collection_order": 7,
+      "rows": 2397,
+      "expected_rows": 2400,
+      "missing_grid_points": 3,
+      "segment_count": 3,
+      "sample_index_gap_count": 2,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999236580260913e-10,
+      "elapsed_min_s": 0.025176281,
+      "elapsed_max_s": 0.057328021,
+      "baseline_rows": 411,
+      "treatment_rows": 1986,
+      "first_treatment_sample_index": 411,
+      "baseline_throughput_mbps": 70.2298437486691,
+      "treatment_throughput_mbps": 48.45199525334592,
+      "treatment_vs_baseline_relative_change": -0.31009393347448366,
+      "first_20s_throughput_mbps": 70.526326442405,
+      "later_100s_throughput_mbps": 48.512567740053086,
+      "later_100s_vs_first_20s_relative_change": -0.31213533743784805,
+      "mean_treatment_overlap_fraction": 0.9999254426777443,
+      "binary_burst_active_fraction": 1.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.8875612192224887,
+      "approximate_effective_rows": 118.30260992335876,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 999.7223003639999,
+      "received_attack_pps": 998.807199732,
+      "attack_delivery_ratio": 0.9990846451742982,
+      "sender_skipped_packets": 29,
+      "sender_scheduled_packets": 99444,
+      "sender_skipped_fraction": 0.00029162141506777685,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 48.45199525334592,
+          "sd": 20.24295556183375,
+          "median": 47.9450327155,
+          "p05": 18.0794541425,
+          "p95": 83.38047124625,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.43533282980866,
+          "sd": 0.5246829970133491,
+          "median": 20.2845,
+          "p05": 20.182,
+          "p95": 21.27325,
+          "robust_outliers_abs_z_gt_5": 171
+        },
+        "rttvar_ms": {
+          "mean": 0.2203247734138973,
+          "sd": 0.3975568660248497,
+          "median": 0.089,
+          "p05": 0.028,
+          "p95": 0.87075,
+          "robust_outliers_abs_z_gt_5": 218
+        },
+        "cwnd_bytes": {
+          "mean": 126406.90030211481,
+          "sd": 53564.9792049839,
+          "median": 124528.0,
+          "p05": 49232.0,
+          "p95": 218286.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.20090634441087613,
+          "sd": 1.0159529453640976,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 1.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "constant-udp-r03",
+      "condition_id": "constant-udp",
+      "scenario_class": "constant_udp",
+      "collection_order": 2,
+      "rows": 2397,
+      "expected_rows": 2400,
+      "missing_grid_points": 3,
+      "segment_count": 3,
+      "sample_index_gap_count": 2,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.994156199700228e-10,
+      "elapsed_min_s": 0.034917692,
+      "elapsed_max_s": 0.07067235,
+      "baseline_rows": 411,
+      "treatment_rows": 1986,
+      "first_treatment_sample_index": 411,
+      "baseline_throughput_mbps": 36.96735815922871,
+      "treatment_throughput_mbps": 47.81692314943706,
+      "treatment_vs_baseline_relative_change": 0.29349040695513734,
+      "first_20s_throughput_mbps": 36.91699347144,
+      "later_100s_throughput_mbps": 47.76724896827691,
+      "later_100s_vs_first_20s_relative_change": 0.2939095109473355,
+      "mean_treatment_overlap_fraction": 0.9999980401299094,
+      "binary_burst_active_fraction": 1.0,
+      "burst_vs_interburst_throughput_difference_mbps": null,
+      "lag1_throughput_autocorrelation": 0.798695810184143,
+      "approximate_effective_rows": 222.26666605364645,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 999.589967495,
+      "received_attack_pps": 998.52410287,
+      "attack_delivery_ratio": 0.9989336981565841,
+      "sender_skipped_packets": 41,
+      "sender_scheduled_packets": 99450,
+      "sender_skipped_fraction": 0.0004122674710910005,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 47.81692314943706,
+          "sd": 17.160735614157126,
+          "median": 46.389647986,
+          "p05": 21.79219410225,
+          "p95": 78.5619313825,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.417767371601208,
+          "sd": 0.34923424148922455,
+          "median": 20.313,
+          "p05": 20.182,
+          "p95": 20.906,
+          "robust_outliers_abs_z_gt_5": 83
+        },
+        "rttvar_ms": {
+          "mean": 0.21535599194360525,
+          "sd": 0.3717015251994738,
+          "median": 0.1065,
+          "p05": 0.02925,
+          "p95": 0.745,
+          "robust_outliers_abs_z_gt_5": 164
+        },
+        "cwnd_bytes": {
+          "mean": 124200.63242698892,
+          "sd": 43473.706586760854,
+          "median": 120184.0,
+          "p05": 59368.0,
+          "p95": 202358.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.2014098690835851,
+          "sd": 1.0151090453681293,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p1000ms-r01",
+      "condition_id": "lddos-p1000ms",
+      "scenario_class": "lddos",
+      "collection_order": 3,
+      "rows": 2398,
+      "expected_rows": 2400,
+      "missing_grid_points": 2,
+      "segment_count": 3,
+      "sample_index_gap_count": 2,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999520797355217e-10,
+      "elapsed_min_s": 0.026574784,
+      "elapsed_max_s": 0.062016746,
+      "baseline_rows": 407,
+      "treatment_rows": 1991,
+      "first_treatment_sample_index": 407,
+      "baseline_throughput_mbps": 29.365158340407863,
+      "treatment_throughput_mbps": 41.83619637025716,
+      "treatment_vs_baseline_relative_change": 0.42468826100925716,
+      "first_20s_throughput_mbps": 29.3704513091225,
+      "later_100s_throughput_mbps": 41.791444391430936,
+      "later_100s_vs_first_20s_relative_change": 0.4229078045678671,
+      "mean_treatment_overlap_fraction": 0.0999672486494224,
+      "binary_burst_active_fraction": 0.15017579105976897,
+      "burst_vs_interburst_throughput_difference_mbps": -18.92275819324468,
+      "lag1_throughput_autocorrelation": 0.8462492292401261,
+      "approximate_effective_rows": 165.80523351600797,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 939.594421386,
+      "received_attack_pps": 937.28627941,
+      "attack_delivery_ratio": 0.9975434699020507,
+      "sender_skipped_packets": 6372,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.06372,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 41.83619637025716,
+          "sd": 21.111617013290967,
+          "median": 37.534898546,
+          "p05": 14.585977841,
+          "p95": 85.13051935300001,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 22.90693319939729,
+          "sd": 7.83923262736779,
+          "median": 20.299,
+          "p05": 20.114,
+          "p95": 42.7915,
+          "robust_outliers_abs_z_gt_5": 343
+        },
+        "rttvar_ms": {
+          "mean": 0.816696634856856,
+          "sd": 1.6278826372892072,
+          "median": 0.104,
+          "p05": 0.022,
+          "p95": 4.7524999999999995,
+          "robust_outliers_abs_z_gt_5": 415
+        },
+        "cwnd_bytes": {
+          "mean": 117272.0,
+          "sd": 55838.175531093475,
+          "median": 104256.0,
+          "p05": 44888.0,
+          "p95": 230232.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.1737820190858865,
+          "sd": 0.8768007805321861,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.5,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p1000ms-r02",
+      "condition_id": "lddos-p1000ms",
+      "scenario_class": "lddos",
+      "collection_order": 4,
+      "rows": 2399,
+      "expected_rows": 2400,
+      "missing_grid_points": 1,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999911595859885e-10,
+      "elapsed_min_s": 0.025208174,
+      "elapsed_max_s": 0.056700973,
+      "baseline_rows": 412,
+      "treatment_rows": 1987,
+      "first_treatment_sample_index": 412,
+      "baseline_throughput_mbps": 60.52122723037136,
+      "treatment_throughput_mbps": 46.73520091836738,
+      "treatment_vs_baseline_relative_change": -0.2277882809535253,
+      "first_20s_throughput_mbps": 59.76140220400001,
+      "later_100s_throughput_mbps": 46.9699994807949,
+      "later_100s_vs_first_20s_relative_change": -0.21404120806169677,
+      "mean_treatment_overlap_fraction": 0.10065706980120785,
+      "binary_burst_active_fraction": 0.1509813789632612,
+      "burst_vs_interburst_throughput_difference_mbps": -20.105307304795538,
+      "lag1_throughput_autocorrelation": 0.7879254721114948,
+      "approximate_effective_rows": 235.68772495690575,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 959.887774888,
+      "received_attack_pps": 957.996172145,
+      "attack_delivery_ratio": 0.9980293501047862,
+      "sender_skipped_packets": 4600,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.046,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 46.73520091836738,
+          "sd": 20.002575597613287,
+          "median": 43.817156172,
+          "p05": 18.5199671781,
+          "p95": 83.309807313,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 23.073099647710112,
+          "sd": 8.228178170908821,
+          "median": 20.257,
+          "p05": 20.108,
+          "p95": 43.41059999999995,
+          "robust_outliers_abs_z_gt_5": 366
+        },
+        "rttvar_ms": {
+          "mean": 0.8745933568193256,
+          "sd": 1.8147147256426852,
+          "median": 0.089,
+          "p05": 0.019,
+          "p95": 5.518199999999998,
+          "robust_outliers_abs_z_gt_5": 455
+        },
+        "cwnd_bytes": {
+          "mean": 131397.07297433316,
+          "sd": 49231.620564143646,
+          "median": 124528.0,
+          "p05": 63712.0,
+          "p95": 220096.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.17413185707096124,
+          "sd": 0.9407819532236482,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p1000ms-r03",
+      "condition_id": "lddos-p1000ms",
+      "scenario_class": "lddos",
+      "collection_order": 14,
+      "rows": 2398,
+      "expected_rows": 2400,
+      "missing_grid_points": 2,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999094471713761e-10,
+      "elapsed_min_s": 0.037357914,
+      "elapsed_max_s": 0.055518289,
+      "baseline_rows": 402,
+      "treatment_rows": 1996,
+      "first_treatment_sample_index": 402,
+      "baseline_throughput_mbps": 43.778061465072135,
+      "treatment_throughput_mbps": 50.175134699356214,
+      "treatment_vs_baseline_relative_change": 0.14612509143165045,
+      "first_20s_throughput_mbps": 43.78269316008249,
+      "later_100s_throughput_mbps": 50.16780395637687,
+      "later_100s_vs_first_20s_relative_change": 0.14583641013010618,
+      "mean_treatment_overlap_fraction": 0.1002089975230461,
+      "binary_burst_active_fraction": 0.15030060120240482,
+      "burst_vs_interburst_throughput_difference_mbps": -24.3065118639672,
+      "lag1_throughput_autocorrelation": 0.821235115582677,
+      "approximate_effective_rows": 195.9190805426674,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 982.064435787,
+      "received_attack_pps": 980.773062399,
+      "attack_delivery_ratio": 0.9986850421001499,
+      "sender_skipped_packets": 1898,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.01898,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 50.175134699356214,
+          "sd": 22.193339178304527,
+          "median": 46.304356993,
+          "p05": 18.7628981145,
+          "p95": 93.76701118025001,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 23.553165330661322,
+          "sd": 9.368912226159136,
+          "median": 20.246499999999997,
+          "p05": 20.103749999999998,
+          "p95": 46.553000000000004,
+          "robust_outliers_abs_z_gt_5": 396
+        },
+        "rttvar_ms": {
+          "mean": 0.9004008016032065,
+          "sd": 1.9072859925356411,
+          "median": 0.093,
+          "p05": 0.018,
+          "p95": 5.45075,
+          "robust_outliers_abs_z_gt_5": 412
+        },
+        "cwnd_bytes": {
+          "mean": 143011.7635270541,
+          "sd": 56874.24868335786,
+          "median": 133216.0,
+          "p05": 63712.0,
+          "p95": 250504.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.18286573146292584,
+          "sd": 1.0323717754349946,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p200ms-r01",
+      "condition_id": "lddos-p200ms",
+      "scenario_class": "lddos",
+      "collection_order": 9,
+      "rows": 2399,
+      "expected_rows": 2400,
+      "missing_grid_points": 1,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.998526037525153e-10,
+      "elapsed_min_s": 0.03498665,
+      "elapsed_max_s": 0.061110117,
+      "baseline_rows": 403,
+      "treatment_rows": 1996,
+      "first_treatment_sample_index": 403,
+      "baseline_throughput_mbps": 40.63702872326054,
+      "treatment_throughput_mbps": 47.68358557136022,
+      "treatment_vs_baseline_relative_change": 0.17340236403815232,
+      "first_20s_throughput_mbps": 40.4622942360625,
+      "later_100s_throughput_mbps": 47.707974828156075,
+      "later_100s_vs_first_20s_relative_change": 0.17907241121379072,
+      "mean_treatment_overlap_fraction": 0.10007113671142284,
+      "binary_burst_active_fraction": 0.25,
+      "burst_vs_interburst_throughput_difference_mbps": 3.574256458066138,
+      "lag1_throughput_autocorrelation": 0.7720343218558078,
+      "approximate_effective_rows": 256.7780363866073,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 995.267013013,
+      "received_attack_pps": 994.265214272,
+      "attack_delivery_ratio": 0.9989934372104153,
+      "sender_skipped_packets": 652,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.00652,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 47.68358557136022,
+          "sd": 17.13587244470933,
+          "median": 45.122378149499994,
+          "p05": 21.3226716895,
+          "p95": 78.11281535399999,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 20.677404809619237,
+          "sd": 1.6756636823652618,
+          "median": 20.175,
+          "p05": 20.09675,
+          "p95": 23.33375,
+          "robust_outliers_abs_z_gt_5": 356
+        },
+        "rttvar_ms": {
+          "mean": 0.4552074148296593,
+          "sd": 0.8538092842079134,
+          "median": 0.057,
+          "p05": 0.016,
+          "p95": 2.7632499999999998,
+          "robust_outliers_abs_z_gt_5": 536
+        },
+        "cwnd_bytes": {
+          "mean": 127672.10420841683,
+          "sd": 46278.48206682222,
+          "median": 123080.0,
+          "p05": 55024.0,
+          "p95": 211408.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.19839679358717435,
+          "sd": 1.023394241876269,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p200ms-r02",
+      "condition_id": "lddos-p200ms",
+      "scenario_class": "lddos",
+      "collection_order": 13,
+      "rows": 2395,
+      "expected_rows": 2400,
+      "missing_grid_points": 5,
+      "segment_count": 4,
+      "sample_index_gap_count": 3,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.997602331968665e-10,
+      "elapsed_min_s": 0.036640191,
+      "elapsed_max_s": 0.069446865,
+      "baseline_rows": 397,
+      "treatment_rows": 1998,
+      "first_treatment_sample_index": 400,
+      "baseline_throughput_mbps": 40.14889936256675,
+      "treatment_throughput_mbps": 42.36420100851502,
+      "treatment_vs_baseline_relative_change": 0.05517714510534567,
+      "first_20s_throughput_mbps": 40.14889936256675,
+      "later_100s_throughput_mbps": 42.36420100851502,
+      "later_100s_vs_first_20s_relative_change": 0.05517714510534567,
+      "mean_treatment_overlap_fraction": 0.10002803923973974,
+      "binary_burst_active_fraction": 0.5,
+      "burst_vs_interburst_throughput_difference_mbps": -2.9179306578208184,
+      "lag1_throughput_autocorrelation": 0.8230464404847393,
+      "approximate_effective_rows": 193.93538423381185,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 996.911779029,
+      "received_attack_pps": 995.73126773,
+      "attack_delivery_ratio": 0.9988158317277084,
+      "sender_skipped_packets": 352,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.00352,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 42.36420100851502,
+          "sd": 17.52559157756645,
+          "median": 40.4861850175,
+          "p05": 18.0668681176,
+          "p95": 76.97128378859993,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 21.04971221221221,
+          "sd": 2.241973644245902,
+          "median": 20.189,
+          "p05": 20.097,
+          "p95": 27.031449999999996,
+          "robust_outliers_abs_z_gt_5": 477
+        },
+        "rttvar_ms": {
+          "mean": 0.6538408408408407,
+          "sd": 1.2785189168035922,
+          "median": 0.079,
+          "p05": 0.018,
+          "p95": 2.8770499999999988,
+          "robust_outliers_abs_z_gt_5": 533
+        },
+        "cwnd_bytes": {
+          "mean": 113112.13613613613,
+          "sd": 48591.27907904145,
+          "median": 105704.0,
+          "p05": 47784.0,
+          "p95": 202720.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.1916916916916917,
+          "sd": 0.9429341059338351,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.14999999999986358,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p200ms-r03",
+      "condition_id": "lddos-p200ms",
+      "scenario_class": "lddos",
+      "collection_order": 12,
+      "rows": 2393,
+      "expected_rows": 2400,
+      "missing_grid_points": 7,
+      "segment_count": 5,
+      "sample_index_gap_count": 4,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999236580260913e-10,
+      "elapsed_min_s": 0.033106857,
+      "elapsed_max_s": 0.067273231,
+      "baseline_rows": 402,
+      "treatment_rows": 1991,
+      "first_treatment_sample_index": 403,
+      "baseline_throughput_mbps": 55.683739490467666,
+      "treatment_throughput_mbps": 53.18500700197288,
+      "treatment_vs_baseline_relative_change": -0.04487364734048687,
+      "first_20s_throughput_mbps": 55.65837140380702,
+      "later_100s_throughput_mbps": 53.19384254061033,
+      "later_100s_vs_first_20s_relative_change": -0.04427957198596922,
+      "mean_treatment_overlap_fraction": 0.09988729563586138,
+      "binary_burst_active_fraction": 0.49974886991461576,
+      "burst_vs_interburst_throughput_difference_mbps": -5.535537167809089,
+      "lag1_throughput_autocorrelation": 0.7539105070624442,
+      "approximate_effective_rows": 279.35529119971767,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 994.0918275409999,
+      "received_attack_pps": 993.019765762,
+      "attack_delivery_ratio": 0.9989215666507874,
+      "sender_skipped_packets": 660,
+      "sender_scheduled_packets": 99878,
+      "sender_skipped_fraction": 0.006608061835439236,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 53.18500700197288,
+          "sd": 20.56765346949751,
+          "median": 51.049850365,
+          "p05": 23.602532657,
+          "p95": 91.8639813825,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 21.745566047212456,
+          "sd": 3.328899177838443,
+          "median": 20.227,
+          "p05": 20.102,
+          "p95": 30.796,
+          "robust_outliers_abs_z_gt_5": 508
+        },
+        "rttvar_ms": {
+          "mean": 0.9405971873430437,
+          "sd": 1.838764526630339,
+          "median": 0.097,
+          "p05": 0.0195,
+          "p95": 6.154,
+          "robust_outliers_abs_z_gt_5": 526
+        },
+        "cwnd_bytes": {
+          "mean": 146585.45454545456,
+          "sd": 59663.14767767334,
+          "median": 140456.0,
+          "p05": 62264.0,
+          "p95": 253400.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.18232044198895028,
+          "sd": 1.0396215197371148,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p500ms-r01",
+      "condition_id": "lddos-p500ms",
+      "scenario_class": "lddos",
+      "collection_order": 15,
+      "rows": 2398,
+      "expected_rows": 2400,
+      "missing_grid_points": 2,
+      "segment_count": 2,
+      "sample_index_gap_count": 1,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.998597091798729e-10,
+      "elapsed_min_s": 0.04012487,
+      "elapsed_max_s": 0.068379736,
+      "baseline_rows": 403,
+      "treatment_rows": 1995,
+      "first_treatment_sample_index": 403,
+      "baseline_throughput_mbps": 36.59131589144169,
+      "treatment_throughput_mbps": 46.318226888482705,
+      "treatment_vs_baseline_relative_change": 0.26582566819675474,
+      "first_20s_throughput_mbps": 36.544273398585,
+      "later_100s_throughput_mbps": 46.3130398335035,
+      "later_100s_vs_first_20s_relative_change": 0.26731319373548557,
+      "mean_treatment_overlap_fraction": 0.1002923697859649,
+      "binary_burst_active_fraction": 0.20050125313283207,
+      "burst_vs_interburst_throughput_difference_mbps": -3.8267525075133335,
+      "lag1_throughput_autocorrelation": 0.7793965457778805,
+      "approximate_effective_rows": 247.33322778298,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 994.270680447,
+      "received_attack_pps": 993.288763879,
+      "attack_delivery_ratio": 0.9990124253009668,
+      "sender_skipped_packets": 767,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.00767,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 46.318226888482705,
+          "sd": 21.361284624308073,
+          "median": 40.335244099,
+          "p05": 21.3319937825,
+          "p95": 91.7923220887,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 22.093273684210526,
+          "sd": 5.198126687612145,
+          "median": 20.198,
+          "p05": 20.099,
+          "p95": 29.9786,
+          "robust_outliers_abs_z_gt_5": 482
+        },
+        "rttvar_ms": {
+          "mean": 0.9384882205513784,
+          "sd": 1.8883806596615904,
+          "median": 0.073,
+          "p05": 0.017,
+          "p95": 5.311899999999999,
+          "robust_outliers_abs_z_gt_5": 522
+        },
+        "cwnd_bytes": {
+          "mean": 129100.63157894737,
+          "sd": 57944.47850999689,
+          "median": 111496.0,
+          "p05": 60816.0,
+          "p95": 247608.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.17293233082706766,
+          "sd": 0.9133299995052827,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 0.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p500ms-r02",
+      "condition_id": "lddos-p500ms",
+      "scenario_class": "lddos",
+      "collection_order": 6,
+      "rows": 2395,
+      "expected_rows": 2400,
+      "missing_grid_points": 5,
+      "segment_count": 4,
+      "sample_index_gap_count": 3,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.998774727482669e-10,
+      "elapsed_min_s": 0.03530209,
+      "elapsed_max_s": 0.068248735,
+      "baseline_rows": 403,
+      "treatment_rows": 1992,
+      "first_treatment_sample_index": 403,
+      "baseline_throughput_mbps": 39.425649516193545,
+      "treatment_throughput_mbps": 40.337673878390056,
+      "treatment_vs_baseline_relative_change": 0.02313276695218198,
+      "first_20s_throughput_mbps": 39.395799975014995,
+      "later_100s_throughput_mbps": 40.342287283595496,
+      "later_100s_vs_first_20s_relative_change": 0.024025081586889156,
+      "mean_treatment_overlap_fraction": 0.09995847568473895,
+      "binary_burst_active_fraction": 0.2003012048192771,
+      "burst_vs_interburst_throughput_difference_mbps": -11.16726049840241,
+      "lag1_throughput_autocorrelation": 0.6829558467619522,
+      "approximate_effective_rows": 375.2635308081982,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 992.7449817520001,
+      "received_attack_pps": 991.653183636,
+      "attack_delivery_ratio": 0.9989002229816631,
+      "sender_skipped_packets": 889,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.00889,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 40.337673878390056,
+          "sd": 16.10721805760684,
+          "median": 40.5683447855,
+          "p05": 16.21970503655,
+          "p95": 66.23470913559996,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 21.701686746987953,
+          "sd": 4.366974108712209,
+          "median": 20.195500000000003,
+          "p05": 20.0971,
+          "p95": 34.811399999999985,
+          "robust_outliers_abs_z_gt_5": 376
+        },
+        "rttvar_ms": {
+          "mean": 0.7043890562248997,
+          "sd": 1.5331496184741844,
+          "median": 0.072,
+          "p05": 0.016,
+          "p95": 5.012599999999995,
+          "robust_outliers_abs_z_gt_5": 485
+        },
+        "cwnd_bytes": {
+          "mean": 110164.30522088353,
+          "sd": 40515.27747015178,
+          "median": 110048.0,
+          "p05": 47132.400000000016,
+          "p95": 176656.0,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.17670682730923695,
+          "sd": 0.8580282949242303,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 1.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    },
+    {
+      "run_id": "lddos-p500ms-r03",
+      "condition_id": "lddos-p500ms",
+      "scenario_class": "lddos",
+      "collection_order": 1,
+      "rows": 2398,
+      "expected_rows": 2400,
+      "missing_grid_points": 2,
+      "segment_count": 3,
+      "sample_index_gap_count": 2,
+      "gaps_without_new_segment": 0,
+      "timestamp_monotonic_delta_max_error_ns": 0,
+      "throughput_arithmetic_max_abs_error": 4.999947122996673e-10,
+      "elapsed_min_s": 0.029350516,
+      "elapsed_max_s": 0.056954105,
+      "baseline_rows": 401,
+      "treatment_rows": 1997,
+      "first_treatment_sample_index": 401,
+      "baseline_throughput_mbps": 61.393010339720696,
+      "treatment_throughput_mbps": 42.19627729701352,
+      "treatment_vs_baseline_relative_change": -0.31268597086999445,
+      "first_20s_throughput_mbps": 61.32211999089,
+      "later_100s_throughput_mbps": 42.220077533537534,
+      "later_100s_vs_first_20s_relative_change": -0.3115032953881937,
+      "mean_treatment_overlap_fraction": 0.10023113268602904,
+      "binary_burst_active_fraction": 0.200300450676014,
+      "burst_vs_interburst_throughput_difference_mbps": -12.16000506105243,
+      "lag1_throughput_autocorrelation": 0.7494647364258362,
+      "approximate_effective_rows": 285.983998957166,
+      "expected_attack_pps": 1000.0,
+      "sender_attack_pps": 962.265983678,
+      "received_attack_pps": 960.775091274,
+      "attack_delivery_ratio": 0.998450644178129,
+      "sender_skipped_packets": 3831,
+      "sender_scheduled_packets": 100000,
+      "sender_skipped_fraction": 0.03831,
+      "schema_version": 8,
+      "source_tree_sha256": "50c2c0991f82d31ba32c6e4e69efe1600b1bc22a5472227347284e6471999896",
+      "experiment_config_sha256": "eaf4dac372a795919610db9b6fc155c7186dd6bb9c94a26ef4528aee4f2cf29a",
+      "docker_rootfs_layers": [
+        "sha256:32ab39660fd51c6dc3aae486b42d42bbe8fe4c1db78eaf57bb9c21198de48a16",
+        "sha256:bd6a4ef410a49654ed030707ae184f7a511849aa59b25e7fca8207d331b50a18",
+        "sha256:20f314114f0ed35844810c4b8adb11fd376c5b46ccaa2a53c305cdaff395a770",
+        "sha256:5fc89d1b8b18f218662e29024ead8f2b476460d3bb0cc5e8e31da3bbf95c74aa",
+        "sha256:3097be64cc1ef10f5e69ddabd21223ac8d8a563aff7c9916d4b68282d82c9252",
+        "sha256:f2c292e39a70a999ee7bfec615a21f15d45f3b8cece5138222c62bacd1af2b20",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      ],
+      "metrics": {
+        "throughput_mbps": {
+          "mean": 42.19627729701352,
+          "sd": 19.10159573374233,
+          "median": 37.999611038,
+          "p05": 18.761681361,
+          "p95": 80.2055824098,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "rtt_ms": {
+          "mean": 21.964128693039562,
+          "sd": 4.709161833097643,
+          "median": 20.278,
+          "p05": 20.101,
+          "p95": 35.91019999999999,
+          "robust_outliers_abs_z_gt_5": 401
+        },
+        "rttvar_ms": {
+          "mean": 0.7997000500751127,
+          "sd": 1.6441820107987635,
+          "median": 0.099,
+          "p05": 0.023,
+          "p95": 4.767599999999991,
+          "robust_outliers_abs_z_gt_5": 472
+        },
+        "cwnd_bytes": {
+          "mean": 117032.04406609914,
+          "sd": 53322.12399179213,
+          "median": 105704.0,
+          "p05": 52128.0,
+          "p95": 223281.59999999974,
+          "robust_outliers_abs_z_gt_5": 0
+        },
+        "retransmits_delta": {
+          "mean": 0.19679519278918378,
+          "sd": 0.9652425243837338,
+          "median": 0.0,
+          "p05": 0.0,
+          "p95": 1.0,
+          "robust_outliers_abs_z_gt_5": 0
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "title": "The pilot does not show consistent LDDoS throughput degradation",
+      "evidence": {
+        "condition_relative_difference_from_benign": {
+          "lddos-p1000ms": 0.01838110844455572,
+          "lddos-p200ms": 0.05130967241854129,
+          "lddos-p500ms": -0.05424213461736778
+        },
+        "within_run_relative_changes": {
+          "lddos-p1000ms-r01": 0.42468826100925716,
+          "lddos-p1000ms-r02": -0.2277882809535253,
+          "lddos-p1000ms-r03": 0.14612509143165045,
+          "lddos-p200ms-r01": 0.17340236403815232,
+          "lddos-p200ms-r02": 0.05517714510534567,
+          "lddos-p200ms-r03": -0.04487364734048687,
+          "lddos-p500ms-r01": 0.26582566819675474,
+          "lddos-p500ms-r02": 0.02313276695218198,
+          "lddos-p500ms-r03": -0.31268597086999445
+        }
+      },
+      "action": "Do not train the final model or launch Full collection with this exact treatment. Run a new calibration batch with prospectively chosen load/topology settings that produce a reproducible adverse effect while retaining an equal-average-rate constant control."
+    },
+    {
+      "severity": "high",
+      "title": "Nominally comparable pre-treatment throughput is highly unstable",
+      "evidence": {
+        "first_20s_min_mbps": 29.3704513091225,
+        "first_20s_max_mbps": 70.526326442405,
+        "benign_later_vs_first20": {
+          "benign-r01": 0.35865698445387806,
+          "benign-r02": 0.24137578759666006,
+          "benign-r03": -0.12094125705195462
+        }
+      },
+      "action": "Investigate TCP-flow stationarity and background host contention. Extend or redesign stabilization, record CPU/resource telemetry, and require a prospective baseline-stability criterion before accepting Full runs."
+    },
+    {
+      "severity": "high",
+      "title": "Periodic attack generation is materially below schedule in several runs",
+      "evidence": [
+        {
+          "run_id": "lddos-p1000ms-r01",
+          "skipped_fraction": 0.06372,
+          "received_attack_pps": 937.28627941
+        },
+        {
+          "run_id": "lddos-p1000ms-r02",
+          "skipped_fraction": 0.046,
+          "received_attack_pps": 957.996172145
+        },
+        {
+          "run_id": "lddos-p500ms-r03",
+          "skipped_fraction": 0.03831,
+          "received_attack_pps": 960.775091274
+        }
+      ],
+      "action": "Before Full collection, reduce sender scheduling contention or pin resources, then tighten the sender skip acceptance threshold to 2% or justify a wider limit prospectively."
+    },
+    {
+      "severity": "high",
+      "title": "The pilot has only three independent runs per condition",
+      "evidence": {
+        "runs_per_condition": {
+          "benign": 3,
+          "constant-udp": 3,
+          "lddos-p1000ms": 3,
+          "lddos-p200ms": 3,
+          "lddos-p500ms": 3
+        },
+        "split_runs": {
+          "train": 5,
+          "validation": 5,
+          "test": 5
+        }
+      },
+      "action": "Use the pilot only for direction and variance planning. Do not make performance or detection claims until the predeclared Full dataset is collected."
+    },
+    {
+      "severity": "high",
+      "title": "Rows are strongly dependent time-series observations",
+      "evidence": {
+        "benign": {
+          "n_runs": 3,
+          "mean": 0.8522431739516048,
+          "sd": 0.04373755795633227,
+          "min": 0.8113519098915126,
+          "max": 0.898357899628669,
+          "ci95": [
+            0.743593056812414,
+            0.9608932910907955
+          ]
+        },
+        "constant-udp": {
+          "n_runs": 3,
+          "mean": 0.8479482741528165,
+          "sd": 0.04521012579435353,
+          "min": 0.798695810184143,
+          "max": 0.8875612192224887,
+          "ci95": [
+            0.7356400957140865,
+            0.9602564525915465
+          ]
+        },
+        "lddos-p1000ms": {
+          "n_runs": 3,
+          "mean": 0.8184699389780993,
+          "sd": 0.029260037809968262,
+          "min": 0.7879254721114948,
+          "max": 0.8462492292401261,
+          "ci95": [
+            0.7457839756071166,
+            0.8911559023490819
+          ]
+        },
+        "lddos-p200ms": {
+          "n_runs": 3,
+          "mean": 0.7829970898009971,
+          "sd": 0.03584802690955329,
+          "min": 0.7539105070624442,
+          "max": 0.8230464404847393,
+          "ci95": [
+            0.6939456542631351,
+            0.8720485253388591
+          ]
+        },
+        "lddos-p500ms": {
+          "n_runs": 3,
+          "mean": 0.7372723763218897,
+          "sd": 0.04936286398040992,
+          "min": 0.6829558467619522,
+          "max": 0.7793965457778805,
+          "ci95": [
+            0.6146482243481514,
+            0.859896528295628
+          ]
+        }
+      },
+      "action": "Split and bootstrap by run. Report per-run metrics and run-level confidence intervals; never treat 35,955 rows as independent replicates."
+    },
+    {
+      "severity": "high",
+      "title": "Binary attack labels do not equal an LDDoS class label",
+      "evidence": {
+        "rows": 35955,
+        "lddos_treatment_rows": 17943,
+        "constant_udp_treatment_rows": 5952,
+        "attack_treatment_active_rows": 23895,
+        "attack_burst_active_rows": 10543,
+        "overlap_positive_rows": 10543
+      },
+      "action": "Define LDDoS-positive rows as scenario_class == 'lddos' and treatment active for evaluation. Keep constant UDP as a negative degradation control. Never use attack labels or scenario metadata as model inputs."
+    },
+    {
+      "severity": "medium",
+      "title": "Random phase is implemented as a delayed treatment onset",
+      "evidence": {
+        "constant-udp-r01": {
+          "first_treatment_sample_index": 419,
+          "attack_phase_s": 0.981076381
+        },
+        "constant-udp-r02": {
+          "first_treatment_sample_index": 411,
+          "attack_phase_s": 0.557384822
+        },
+        "constant-udp-r03": {
+          "first_treatment_sample_index": 411,
+          "attack_phase_s": 0.550222359
+        },
+        "lddos-p1000ms-r01": {
+          "first_treatment_sample_index": 407,
+          "attack_phase_s": 0.35275022
+        },
+        "lddos-p1000ms-r02": {
+          "first_treatment_sample_index": 412,
+          "attack_phase_s": 0.613381589
+        },
+        "lddos-p1000ms-r03": {
+          "first_treatment_sample_index": 402,
+          "attack_phase_s": 0.106351045
+        },
+        "lddos-p200ms-r01": {
+          "first_treatment_sample_index": 403,
+          "attack_phase_s": 0.179551114
+        },
+        "lddos-p200ms-r02": {
+          "first_treatment_sample_index": 400,
+          "attack_phase_s": 0.043311659
+        },
+        "lddos-p200ms-r03": {
+          "first_treatment_sample_index": 403,
+          "attack_phase_s": 0.192319008
+        },
+        "lddos-p500ms-r01": {
+          "first_treatment_sample_index": 403,
+          "attack_phase_s": 0.195186329
+        },
+        "lddos-p500ms-r02": {
+          "first_treatment_sample_index": 403,
+          "attack_phase_s": 0.164693026
+        },
+        "lddos-p500ms-r03": {
+          "first_treatment_sample_index": 401,
+          "attack_phase_s": 0.059857013
+        }
+      },
+      "action": "For Full collection, keep treatment onset fixed at 20 seconds and randomize the periodic burst schedule relative to that onset. Set constant-control phase to zero so exposure durations are balanced."
+    },
+    {
+      "severity": "medium",
+      "title": "The leakage guard does not blacklist every identifier and timing column",
+      "evidence": {
+        "configured_features": [
+          "cwnd_bytes",
+          "retransmits_delta",
+          "rtt_ms",
+          "rttvar_ms",
+          "throughput_mbps"
+        ],
+        "unprotected_identifier_or_timing_columns": [
+          "_source_file",
+          "acked_bytes_delta",
+          "monotonic_ns",
+          "packets_sent_delta",
+          "run_id",
+          "sample_elapsed_s",
+          "sample_index",
+          "scenario_class",
+          "timestamp_ns"
+        ]
+      },
+      "action": "Keep the explicit five-feature allow-list and strengthen the code to use an allow-list rather than relying only on the metadata blacklist."
+    },
+    {
+      "severity": "low",
+      "title": "A small number of scheduled samples were skipped",
+      "evidence": {
+        "missing": 45,
+        "expected": 36000,
+        "fraction": 0.00125,
+        "maximum_in_one_run": 7,
+        "gaps_without_new_segment": 0
+      },
+      "action": "Retain segment-aware sequence construction and publish per-run missingness. No repair or interpolation is warranted for this pilot."
+    }
+  ]
+}

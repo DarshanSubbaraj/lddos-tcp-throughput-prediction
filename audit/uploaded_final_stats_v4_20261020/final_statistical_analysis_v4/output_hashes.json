@@ -1,0 +1,17 @@
+{
+  "analysis_manifest.json": "c515669556d28083301b4f2836571d02a2e8eba4a51677e998b2123bd33069d9",
+  "completion_audit.csv": "ce0d21af324c02f3c13e2f4d9b1b996f271aba6aaa192c59b0a97ca622ea5db5",
+  "cross_phase_paired_tests.csv": "83e762fd29c8d18e09be5fddb07158e7976f0a44c2709b30224906dd416ead57",
+  "main_treatment_mae.pdf": "1708f7b0b372298546236fc4a141ef30f70371143b57b85c3d5b6ab571abd465",
+  "main_treatment_mae.png": "c529afeb261588e7bcfb14d551e689dcc07787ff2aa71422486147f4267d3303",
+  "primary_paired_differences.pdf": "b60ad58cf82a38488c55d3cd098edccffd1a31251ef931bb753ef89ed0a036b3",
+  "primary_paired_differences.png": "9d421b6052fa28c87e33fbe77874c10ccd0607394a0e0d06c10f771450575de0",
+  "primary_paired_tests.csv": "140b9d86207268242143d51db44eec15efc9a52fbb06733401e9ee532339edf1",
+  "primary_paired_tests.tex": "54b35f2fe6ff2e988722a16f399e17b445c6e1f7f81912867ff66cb89dac364d",
+  "protocol_summary.csv": "87dadf6588b9cb0d474995d877d8c44093abd025c0da517910a83f1d25e09eee",
+  "protocol_treatment_summary.tex": "c261ed55a17edbf58c7052d59610c433db412e3c8c9477d30d3fd5a7527b06bb",
+  "shuffled_label_diagnostic.csv": "738914f30c0ed8e638a7686304cefbc9c7a3d1eccbc090fc79dfe4d4f2085cf4",
+  "subgroup_summary.csv": "54d564f78836edd9494ea9f1e2b957734474b13fce3ff04433e481b0a3188a07",
+  "throughput_history_ablation.csv": "fe962345cbc3a2822e95994ca9dcd8dba37e53198e6d38828bbcca720a7dc20d",
+  "throughput_history_ablation.tex": "6c123bf54588c9a1b1f9f9cac814ee68b4082ca1994d1626d9321341a98d1de7"
+}

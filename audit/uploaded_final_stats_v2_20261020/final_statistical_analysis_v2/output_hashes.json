@@ -1,0 +1,16 @@
+{
+  "analysis_manifest.json": "9b4e524cf1d9409a54969e0a5dd9813fb13e955c9b316ef7f45f2759dd215673",
+  "completion_audit.csv": "ce0d21af324c02f3c13e2f4d9b1b996f271aba6aaa192c59b0a97ca622ea5db5",
+  "cross_phase_paired_tests.csv": "83e762fd29c8d18e09be5fddb07158e7976f0a44c2709b30224906dd416ead57",
+  "main_treatment_mae.pdf": "f90e5b41750d3f16eaa215e93f93f3de3c6349050c39277093157a6ac9763d47",
+  "main_treatment_mae.png": "c529afeb261588e7bcfb14d551e689dcc07787ff2aa71422486147f4267d3303",
+  "primary_paired_differences.pdf": "d8b935b7b335da198d2fd497020c9ab597ec230be80288e239ae5d090777f2f2",
+  "primary_paired_differences.png": "9d421b6052fa28c87e33fbe77874c10ccd0607394a0e0d06c10f771450575de0",
+  "primary_paired_tests.csv": "140b9d86207268242143d51db44eec15efc9a52fbb06733401e9ee532339edf1",
+  "primary_paired_tests.tex": "54b35f2fe6ff2e988722a16f399e17b445c6e1f7f81912867ff66cb89dac364d",
+  "protocol_summary.csv": "87dadf6588b9cb0d474995d877d8c44093abd025c0da517910a83f1d25e09eee",
+  "protocol_treatment_summary.tex": "c261ed55a17edbf58c7052d59610c433db412e3c8c9477d30d3fd5a7527b06bb",
+  "subgroup_summary.csv": "54d564f78836edd9494ea9f1e2b957734474b13fce3ff04433e481b0a3188a07",
+  "throughput_history_ablation.csv": "fe962345cbc3a2822e95994ca9dcd8dba37e53198e6d38828bbcca720a7dc20d",
+  "throughput_history_ablation.tex": "6c123bf54588c9a1b1f9f9cac814ee68b4082ca1994d1626d9321341a98d1de7"
+}

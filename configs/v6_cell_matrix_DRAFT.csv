@@ -1,0 +1,167 @@
+stage,cell_id,tcp_variant,min_rto_ms,condition,rho_nominal,rho_effective,peak_pps_total,period_ms,burst_ms,duty,mean_pps,mean_mbps,period_over_minrto,aperiodic,reps,note
+s1,s1-nr-m500-benign,TcpNewReno,500,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s1,s1-nr-m500-constant-22.4mbps,TcpNewReno,500,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s1,s1-nr-m500-periodic-rho0.896-T500-B125.0,TcpNewReno,500,periodic,0.896,0.896,8000,500,125,0.25,2000.0,22.4,1.0,0,10,"v5-equivalent anchor (8000 pps peak, 125 ms burst)"
+s1,s1-nr-m500-periodic-rho1.0-T125-B28.0,TcpNewReno,500,periodic,1.0,0.9999,8928,125.0,28.002,0.22401,2000.0,22.4,0.25,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T250-B56.0,TcpNewReno,500,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.5,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T375-B84.0,TcpNewReno,500,periodic,1.0,0.9999,8928,375.0,84.005,0.22401,2000.0,22.4,0.75,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T500-B112.0,TcpNewReno,500,periodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,1.0,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T625-B140.0,TcpNewReno,500,periodic,1.0,0.9999,8928,625.0,140.009,0.22401,2000.0,22.4,1.25,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T750-B168.0,TcpNewReno,500,periodic,1.0,0.9999,8928,750.0,168.011,0.22401,2000.0,22.4,1.5,0,10,
+s1,s1-nr-m500-periodic-rho1.0-T1000-B224.0,TcpNewReno,500,periodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,2.0,0,10,
+s1,s1-nr-m500-aperiodic-rho1.0-T250-B56.0,TcpNewReno,500,aperiodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.0-T500-B112.0,TcpNewReno,500,aperiodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.0-T1000-B224.0,TcpNewReno,500,aperiodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-periodic-rho1.25-T125-B22.4,TcpNewReno,500,periodic,1.25,1.2499,11160,125.0,22.401,0.17921,2000.0,22.4,0.25,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T250-B44.8,TcpNewReno,500,periodic,1.25,1.2499,11160,250.0,44.803,0.17921,2000.0,22.4,0.5,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T375-B67.2,TcpNewReno,500,periodic,1.25,1.2499,11160,375.0,67.204,0.17921,2000.0,22.4,0.75,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T500-B89.6,TcpNewReno,500,periodic,1.25,1.2499,11160,500.0,89.606,0.17921,2000.0,22.4,1.0,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T625-B112.0,TcpNewReno,500,periodic,1.25,1.2499,11160,625.0,112.007,0.17921,2000.0,22.4,1.25,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T750-B134.4,TcpNewReno,500,periodic,1.25,1.2499,11160,750.0,134.409,0.17921,2000.0,22.4,1.5,0,10,
+s1,s1-nr-m500-periodic-rho1.25-T1000-B179.2,TcpNewReno,500,periodic,1.25,1.2499,11160,1000.0,179.211,0.17921,2000.0,22.4,2.0,0,10,
+s1,s1-nr-m500-aperiodic-rho1.25-T250-B44.8,TcpNewReno,500,aperiodic,1.25,1.2499,11160,250.0,44.803,0.17921,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.25-T500-B89.6,TcpNewReno,500,aperiodic,1.25,1.2499,11160,500.0,89.606,0.17921,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.25-T1000-B179.2,TcpNewReno,500,aperiodic,1.25,1.2499,11160,1000.0,179.211,0.17921,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-periodic-rho1.5-T125-B18.7,TcpNewReno,500,periodic,1.5,1.4999,13392,125.0,18.668,0.14934,2000.0,22.4,0.25,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T250-B37.3,TcpNewReno,500,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.5,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T375-B56.0,TcpNewReno,500,periodic,1.5,1.4999,13392,375.0,56.004,0.14934,2000.0,22.4,0.75,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T500-B74.7,TcpNewReno,500,periodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,1.0,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T625-B93.3,TcpNewReno,500,periodic,1.5,1.4999,13392,625.0,93.339,0.14934,2000.0,22.4,1.25,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T750-B112.0,TcpNewReno,500,periodic,1.5,1.4999,13392,750.0,112.007,0.14934,2000.0,22.4,1.5,0,10,
+s1,s1-nr-m500-periodic-rho1.5-T1000-B149.3,TcpNewReno,500,periodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,2.0,0,10,
+s1,s1-nr-m500-aperiodic-rho1.5-T250-B37.3,TcpNewReno,500,aperiodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.5-T500-B74.7,TcpNewReno,500,aperiodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-nr-m500-aperiodic-rho1.5-T1000-B149.3,TcpNewReno,500,aperiodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-benign,TcpCubic,500,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s1,s1-cu-m500-constant-22.4mbps,TcpCubic,500,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s1,s1-cu-m500-periodic-rho0.896-T500-B125.0,TcpCubic,500,periodic,0.896,0.896,8000,500,125,0.25,2000.0,22.4,1.0,0,10,"v5-equivalent anchor (8000 pps peak, 125 ms burst)"
+s1,s1-cu-m500-periodic-rho1.0-T125-B28.0,TcpCubic,500,periodic,1.0,0.9999,8928,125.0,28.002,0.22401,2000.0,22.4,0.25,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T250-B56.0,TcpCubic,500,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.5,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T375-B84.0,TcpCubic,500,periodic,1.0,0.9999,8928,375.0,84.005,0.22401,2000.0,22.4,0.75,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T500-B112.0,TcpCubic,500,periodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,1.0,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T625-B140.0,TcpCubic,500,periodic,1.0,0.9999,8928,625.0,140.009,0.22401,2000.0,22.4,1.25,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T750-B168.0,TcpCubic,500,periodic,1.0,0.9999,8928,750.0,168.011,0.22401,2000.0,22.4,1.5,0,10,
+s1,s1-cu-m500-periodic-rho1.0-T1000-B224.0,TcpCubic,500,periodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,2.0,0,10,
+s1,s1-cu-m500-aperiodic-rho1.0-T250-B56.0,TcpCubic,500,aperiodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.0-T500-B112.0,TcpCubic,500,aperiodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.0-T1000-B224.0,TcpCubic,500,aperiodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-periodic-rho1.25-T125-B22.4,TcpCubic,500,periodic,1.25,1.2499,11160,125.0,22.401,0.17921,2000.0,22.4,0.25,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T250-B44.8,TcpCubic,500,periodic,1.25,1.2499,11160,250.0,44.803,0.17921,2000.0,22.4,0.5,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T375-B67.2,TcpCubic,500,periodic,1.25,1.2499,11160,375.0,67.204,0.17921,2000.0,22.4,0.75,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T500-B89.6,TcpCubic,500,periodic,1.25,1.2499,11160,500.0,89.606,0.17921,2000.0,22.4,1.0,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T625-B112.0,TcpCubic,500,periodic,1.25,1.2499,11160,625.0,112.007,0.17921,2000.0,22.4,1.25,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T750-B134.4,TcpCubic,500,periodic,1.25,1.2499,11160,750.0,134.409,0.17921,2000.0,22.4,1.5,0,10,
+s1,s1-cu-m500-periodic-rho1.25-T1000-B179.2,TcpCubic,500,periodic,1.25,1.2499,11160,1000.0,179.211,0.17921,2000.0,22.4,2.0,0,10,
+s1,s1-cu-m500-aperiodic-rho1.25-T250-B44.8,TcpCubic,500,aperiodic,1.25,1.2499,11160,250.0,44.803,0.17921,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.25-T500-B89.6,TcpCubic,500,aperiodic,1.25,1.2499,11160,500.0,89.606,0.17921,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.25-T1000-B179.2,TcpCubic,500,aperiodic,1.25,1.2499,11160,1000.0,179.211,0.17921,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-periodic-rho1.5-T125-B18.7,TcpCubic,500,periodic,1.5,1.4999,13392,125.0,18.668,0.14934,2000.0,22.4,0.25,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T250-B37.3,TcpCubic,500,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.5,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T375-B56.0,TcpCubic,500,periodic,1.5,1.4999,13392,375.0,56.004,0.14934,2000.0,22.4,0.75,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T500-B74.7,TcpCubic,500,periodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,1.0,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T625-B93.3,TcpCubic,500,periodic,1.5,1.4999,13392,625.0,93.339,0.14934,2000.0,22.4,1.25,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T750-B112.0,TcpCubic,500,periodic,1.5,1.4999,13392,750.0,112.007,0.14934,2000.0,22.4,1.5,0,10,
+s1,s1-cu-m500-periodic-rho1.5-T1000-B149.3,TcpCubic,500,periodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,2.0,0,10,
+s1,s1-cu-m500-aperiodic-rho1.5-T250-B37.3,TcpCubic,500,aperiodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.5,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.5-T500-B74.7,TcpCubic,500,aperiodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,1.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s1,s1-cu-m500-aperiodic-rho1.5-T1000-B149.3,TcpCubic,500,aperiodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,2.0,1,10,"start-to-start interval ~U(0.5T,1.5T), mean T"
+s2,s2-nr-m500-periodic-rho1.0-T250-B40.0,TcpNewReno,500,periodic,1.0,0.9999,8928,250,40,0.16,1428.5,15.999,0.5,0,10,
+s2,s2-nr-m500-periodic-rho1.0-T500-B40.0,TcpNewReno,500,periodic,1.0,0.9999,8928,500,40,0.08,714.2,7.999,1.0,0,10,
+s2,s2-nr-m500-periodic-rho1.0-T500-B80.0,TcpNewReno,500,periodic,1.0,0.9999,8928,500,80,0.16,1428.5,15.999,1.0,0,10,
+s2,s2-nr-m500-periodic-rho1.0-T1000-B40.0,TcpNewReno,500,periodic,1.0,0.9999,8928,1000,40,0.04,357.1,4.0,2.0,0,10,
+s2,s2-nr-m500-periodic-rho1.0-T1000-B80.0,TcpNewReno,500,periodic,1.0,0.9999,8928,1000,80,0.08,714.2,7.999,2.0,0,10,
+s2,s2-nr-m500-periodic-rho1.0-T1000-B160.0,TcpNewReno,500,periodic,1.0,0.9999,8928,1000,160,0.16,1428.5,15.999,2.0,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T250-B40.0,TcpNewReno,500,periodic,1.5,1.4999,13392,250,40,0.16,2142.7,23.998,0.5,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T500-B40.0,TcpNewReno,500,periodic,1.5,1.4999,13392,500,40,0.08,1071.4,11.999,1.0,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T500-B80.0,TcpNewReno,500,periodic,1.5,1.4999,13392,500,80,0.16,2142.7,23.998,1.0,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T1000-B40.0,TcpNewReno,500,periodic,1.5,1.4999,13392,1000,40,0.04,535.7,6.0,2.0,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T1000-B80.0,TcpNewReno,500,periodic,1.5,1.4999,13392,1000,80,0.08,1071.4,11.999,2.0,0,10,
+s2,s2-nr-m500-periodic-rho1.5-T1000-B160.0,TcpNewReno,500,periodic,1.5,1.4999,13392,1000,160,0.16,2142.7,23.998,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T250-B40.0,TcpCubic,500,periodic,1.0,0.9999,8928,250,40,0.16,1428.5,15.999,0.5,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T500-B40.0,TcpCubic,500,periodic,1.0,0.9999,8928,500,40,0.08,714.2,7.999,1.0,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T500-B80.0,TcpCubic,500,periodic,1.0,0.9999,8928,500,80,0.16,1428.5,15.999,1.0,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T1000-B40.0,TcpCubic,500,periodic,1.0,0.9999,8928,1000,40,0.04,357.1,4.0,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T1000-B80.0,TcpCubic,500,periodic,1.0,0.9999,8928,1000,80,0.08,714.2,7.999,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.0-T1000-B160.0,TcpCubic,500,periodic,1.0,0.9999,8928,1000,160,0.16,1428.5,15.999,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T250-B40.0,TcpCubic,500,periodic,1.5,1.4999,13392,250,40,0.16,2142.7,23.998,0.5,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T500-B40.0,TcpCubic,500,periodic,1.5,1.4999,13392,500,40,0.08,1071.4,11.999,1.0,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T500-B80.0,TcpCubic,500,periodic,1.5,1.4999,13392,500,80,0.16,2142.7,23.998,1.0,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T1000-B40.0,TcpCubic,500,periodic,1.5,1.4999,13392,1000,40,0.04,535.7,6.0,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T1000-B80.0,TcpCubic,500,periodic,1.5,1.4999,13392,1000,80,0.08,1071.4,11.999,2.0,0,10,
+s2,s2-cu-m500-periodic-rho1.5-T1000-B160.0,TcpCubic,500,periodic,1.5,1.4999,13392,1000,160,0.16,2142.7,23.998,2.0,0,10,
+s2,s2-cu-m500-constant-4.0mbps,TcpCubic,500,constant,,0.0399,356,0.0,0.0,1.0,356,3.987,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-cu-m500-constant-6.0mbps,TcpCubic,500,constant,,0.06,536,0.0,0.0,1.0,536,6.003,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-cu-m500-constant-8.0mbps,TcpCubic,500,constant,,0.08,714,0.0,0.0,1.0,714,7.997,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-cu-m500-constant-12.0mbps,TcpCubic,500,constant,,0.1201,1072,0.0,0.0,1.0,1072,12.006,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-cu-m500-constant-16.0mbps,TcpCubic,500,constant,,0.1599,1428,0.0,0.0,1.0,1428,15.994,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-cu-m500-constant-24.0mbps,TcpCubic,500,constant,,0.2401,2144,0.0,0.0,1.0,2144,24.013,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-4.0mbps,TcpNewReno,500,constant,,0.0399,356,0.0,0.0,1.0,356,3.987,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-6.0mbps,TcpNewReno,500,constant,,0.06,536,0.0,0.0,1.0,536,6.003,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-8.0mbps,TcpNewReno,500,constant,,0.08,714,0.0,0.0,1.0,714,7.997,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-12.0mbps,TcpNewReno,500,constant,,0.1201,1072,0.0,0.0,1.0,1072,12.006,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-16.0mbps,TcpNewReno,500,constant,,0.1599,1428,0.0,0.0,1.0,1428,15.994,,0,10,constant control at same mean as stage-2 periodic cells
+s2,s2-nr-m500-constant-24.0mbps,TcpNewReno,500,constant,,0.2401,2144,0.0,0.0,1.0,2144,24.013,,0,10,constant control at same mean as stage-2 periodic cells
+s3,s3-nr-m200-benign,TcpNewReno,200,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s3,s3-nr-m200-constant-22.4mbps,TcpNewReno,200,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T50-B11.2,TcpNewReno,200,periodic,1.0,0.9999,8928,50.0,11.201,0.22401,2000.0,22.4,0.25,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T100-B22.4,TcpNewReno,200,periodic,1.0,0.9999,8928,100.0,22.401,0.22401,2000.0,22.4,0.5,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T150-B33.6,TcpNewReno,200,periodic,1.0,0.9999,8928,150.0,33.602,0.22401,2000.0,22.4,0.75,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T200-B44.8,TcpNewReno,200,periodic,1.0,0.9999,8928,200.0,44.803,0.22401,2000.0,22.4,1.0,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T250-B56.0,TcpNewReno,200,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,1.25,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T300-B67.2,TcpNewReno,200,periodic,1.0,0.9999,8928,300.0,67.204,0.22401,2000.0,22.4,1.5,0,10,
+s3,s3-nr-m200-periodic-rho1.0-T400-B89.6,TcpNewReno,200,periodic,1.0,0.9999,8928,400.0,89.606,0.22401,2000.0,22.4,2.0,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T50-B7.5,TcpNewReno,200,periodic,1.5,1.4999,13392,50.0,7.467,0.14934,2000.0,22.4,0.25,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T100-B14.9,TcpNewReno,200,periodic,1.5,1.4999,13392,100.0,14.934,0.14934,2000.0,22.4,0.5,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T150-B22.4,TcpNewReno,200,periodic,1.5,1.4999,13392,150.0,22.401,0.14934,2000.0,22.4,0.75,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T200-B29.9,TcpNewReno,200,periodic,1.5,1.4999,13392,200.0,29.869,0.14934,2000.0,22.4,1.0,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T250-B37.3,TcpNewReno,200,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,1.25,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T300-B44.8,TcpNewReno,200,periodic,1.5,1.4999,13392,300.0,44.803,0.14934,2000.0,22.4,1.5,0,10,
+s3,s3-nr-m200-periodic-rho1.5-T400-B59.7,TcpNewReno,200,periodic,1.5,1.4999,13392,400.0,59.737,0.14934,2000.0,22.4,2.0,0,10,
+s3,s3-nr-m1000-benign,TcpNewReno,1000,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s3,s3-nr-m1000-constant-22.4mbps,TcpNewReno,1000,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T250-B56.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.25,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T500-B112.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,0.5,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T750-B168.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,750.0,168.011,0.22401,2000.0,22.4,0.75,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T1000-B224.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,1.0,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T1250-B280.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,1250.0,280.018,0.22401,2000.0,22.4,1.25,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T1500-B336.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,1500.0,336.022,0.22401,2000.0,22.4,1.5,0,10,
+s3,s3-nr-m1000-periodic-rho1.0-T2000-B448.0,TcpNewReno,1000,periodic,1.0,0.9999,8928,2000.0,448.029,0.22401,2000.0,22.4,2.0,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T250-B37.3,TcpNewReno,1000,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.25,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T500-B74.7,TcpNewReno,1000,periodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,0.5,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T750-B112.0,TcpNewReno,1000,periodic,1.5,1.4999,13392,750.0,112.007,0.14934,2000.0,22.4,0.75,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T1000-B149.3,TcpNewReno,1000,periodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,1.0,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T1250-B186.7,TcpNewReno,1000,periodic,1.5,1.4999,13392,1250.0,186.679,0.14934,2000.0,22.4,1.25,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T1500-B224.0,TcpNewReno,1000,periodic,1.5,1.4999,13392,1500.0,224.014,0.14934,2000.0,22.4,1.5,0,10,
+s3,s3-nr-m1000-periodic-rho1.5-T2000-B298.7,TcpNewReno,1000,periodic,1.5,1.4999,13392,2000.0,298.686,0.14934,2000.0,22.4,2.0,0,10,
+s3,s3-cu-m200-benign,TcpCubic,200,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s3,s3-cu-m200-constant-22.4mbps,TcpCubic,200,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T50-B11.2,TcpCubic,200,periodic,1.0,0.9999,8928,50.0,11.201,0.22401,2000.0,22.4,0.25,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T100-B22.4,TcpCubic,200,periodic,1.0,0.9999,8928,100.0,22.401,0.22401,2000.0,22.4,0.5,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T150-B33.6,TcpCubic,200,periodic,1.0,0.9999,8928,150.0,33.602,0.22401,2000.0,22.4,0.75,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T200-B44.8,TcpCubic,200,periodic,1.0,0.9999,8928,200.0,44.803,0.22401,2000.0,22.4,1.0,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T250-B56.0,TcpCubic,200,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,1.25,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T300-B67.2,TcpCubic,200,periodic,1.0,0.9999,8928,300.0,67.204,0.22401,2000.0,22.4,1.5,0,10,
+s3,s3-cu-m200-periodic-rho1.0-T400-B89.6,TcpCubic,200,periodic,1.0,0.9999,8928,400.0,89.606,0.22401,2000.0,22.4,2.0,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T50-B7.5,TcpCubic,200,periodic,1.5,1.4999,13392,50.0,7.467,0.14934,2000.0,22.4,0.25,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T100-B14.9,TcpCubic,200,periodic,1.5,1.4999,13392,100.0,14.934,0.14934,2000.0,22.4,0.5,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T150-B22.4,TcpCubic,200,periodic,1.5,1.4999,13392,150.0,22.401,0.14934,2000.0,22.4,0.75,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T200-B29.9,TcpCubic,200,periodic,1.5,1.4999,13392,200.0,29.869,0.14934,2000.0,22.4,1.0,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T250-B37.3,TcpCubic,200,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,1.25,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T300-B44.8,TcpCubic,200,periodic,1.5,1.4999,13392,300.0,44.803,0.14934,2000.0,22.4,1.5,0,10,
+s3,s3-cu-m200-periodic-rho1.5-T400-B59.7,TcpCubic,200,periodic,1.5,1.4999,13392,400.0,59.737,0.14934,2000.0,22.4,2.0,0,10,
+s3,s3-cu-m1000-benign,TcpCubic,1000,benign,,0.0,0,0.0,0.0,0.0,0,0.0,,0,10,
+s3,s3-cu-m1000-constant-22.4mbps,TcpCubic,1000,constant,,0.224,2000,0.0,0.0,1.0,2000,22.4,,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T250-B56.0,TcpCubic,1000,periodic,1.0,0.9999,8928,250.0,56.004,0.22401,2000.0,22.4,0.25,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T500-B112.0,TcpCubic,1000,periodic,1.0,0.9999,8928,500.0,112.007,0.22401,2000.0,22.4,0.5,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T750-B168.0,TcpCubic,1000,periodic,1.0,0.9999,8928,750.0,168.011,0.22401,2000.0,22.4,0.75,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T1000-B224.0,TcpCubic,1000,periodic,1.0,0.9999,8928,1000.0,224.014,0.22401,2000.0,22.4,1.0,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T1250-B280.0,TcpCubic,1000,periodic,1.0,0.9999,8928,1250.0,280.018,0.22401,2000.0,22.4,1.25,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T1500-B336.0,TcpCubic,1000,periodic,1.0,0.9999,8928,1500.0,336.022,0.22401,2000.0,22.4,1.5,0,10,
+s3,s3-cu-m1000-periodic-rho1.0-T2000-B448.0,TcpCubic,1000,periodic,1.0,0.9999,8928,2000.0,448.029,0.22401,2000.0,22.4,2.0,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T250-B37.3,TcpCubic,1000,periodic,1.5,1.4999,13392,250.0,37.336,0.14934,2000.0,22.4,0.25,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T500-B74.7,TcpCubic,1000,periodic,1.5,1.4999,13392,500.0,74.671,0.14934,2000.0,22.4,0.5,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T750-B112.0,TcpCubic,1000,periodic,1.5,1.4999,13392,750.0,112.007,0.14934,2000.0,22.4,0.75,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T1000-B149.3,TcpCubic,1000,periodic,1.5,1.4999,13392,1000.0,149.343,0.14934,2000.0,22.4,1.0,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T1250-B186.7,TcpCubic,1000,periodic,1.5,1.4999,13392,1250.0,186.679,0.14934,2000.0,22.4,1.25,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T1500-B224.0,TcpCubic,1000,periodic,1.5,1.4999,13392,1500.0,224.014,0.14934,2000.0,22.4,1.5,0,10,
+s3,s3-cu-m1000-periodic-rho1.5-T2000-B298.7,TcpCubic,1000,periodic,1.5,1.4999,13392,2000.0,298.686,0.14934,2000.0,22.4,2.0,0,10,

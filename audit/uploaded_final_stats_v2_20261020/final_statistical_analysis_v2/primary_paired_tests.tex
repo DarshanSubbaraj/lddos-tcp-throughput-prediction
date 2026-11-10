@@ -1,0 +1,10 @@
+\begin{tabular}{llllllrrrrrrrrrrrrrr}
+\toprule
+protocol & analysis\_status & period & metric & candidate & reference & n\_conditions & candidate\_mean & reference\_mean & delta\_candidate\_minus\_reference & delta\_ci\_lo & delta\_ci\_hi & relative\_improvement\_pct & paired\_dz & probability\_candidate\_lower & p\_signflip & p\_wilcoxon\_sensitivity & p\_holm & reject\_holm\_0\_05 & ci\_excludes\_zero \\
+\midrule
+main & exploratory & TREATMENT & MAE & tcn\_bilstm & persistence & 24 & 2.673000 & 5.128500 & -2.455600 & -4.550200 & -0.835900 & 47.880600 & -0.508100 & 0.833300 & 0.000100 & 0.000200 & 0.000400 & True & True \\
+main & exploratory & TREATMENT & MAE & tcn\_bilstm & ridge & 24 & 2.673000 & 3.727300 & -1.054300 & -1.274400 & -0.846000 & 28.286000 & -1.915900 & 1.000000 & 0.000000 & 0.000000 & 0.000000 & True & True \\
+main & exploratory & TREATMENT & MAE & tcn\_bilstm & tcn & 24 & 2.673000 & 2.713000 & -0.040000 & -0.111400 & 0.026900 & 1.474000 & -0.226700 & 0.500000 & 0.287300 & 0.490800 & 0.574500 & False & False \\
+main & exploratory & TREATMENT & MAE & tcn\_bilstm & tcn\_bilstm\_attention & 24 & 2.673000 & 2.685200 & -0.012200 & -0.060800 & 0.035600 & 0.455600 & -0.099200 & 0.500000 & 0.628200 & 0.704800 & 0.628200 & False & False \\
+\bottomrule
+\end{tabular}

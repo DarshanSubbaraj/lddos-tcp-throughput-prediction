@@ -1,0 +1,787 @@
+{
+  "dataset_files": 192,
+  "files": [
+    {
+      "name": "dataset_att1_rate1000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts100_ibi500ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts200_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts200_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts400_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts400_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate1000_pkts400_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts100_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts100_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts200_ibi200ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts200_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts200_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts400_ibi200ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts400_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate3000_pkts400_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts100_ibi500ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts200_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts200_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts400_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate5000_pkts400_ibi500ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts100_ibi300ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts100_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts200_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts200_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts400_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts400_ibi300ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att1_rate8000_pkts400_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts100_ibi200ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts100_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts200_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts200_ibi400ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts200_ibi500ms.csv",
+      "rows": 58
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts400_ibi200ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate1000_pkts400_ibi500ms.csv",
+      "rows": 50
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts100_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts100_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts200_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts200_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts400_ibi200ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts400_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate3000_pkts400_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts100_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts100_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts100_ibi500ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts200_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts200_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts200_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts200_ibi500ms.csv",
+      "rows": 68
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts400_ibi200ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts400_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate5000_pkts400_ibi500ms.csv",
+      "rows": 80
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts100_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts100_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts200_ibi300ms.csv",
+      "rows": 80
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts200_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts200_ibi500ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts400_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att2_rate8000_pkts400_ibi500ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts100_ibi300ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts100_ibi500ms.csv",
+      "rows": 30
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts200_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts200_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts200_ibi500ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts400_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts400_ibi400ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att3_rate1000_pkts400_ibi500ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts100_ibi200ms.csv",
+      "rows": 30
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts200_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts200_ibi300ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts200_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts200_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts400_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts400_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate3000_pkts400_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts100_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts100_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts200_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts200_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts400_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts400_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts400_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate5000_pkts400_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts100_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts100_ibi300ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts100_ibi400ms.csv",
+      "rows": 40
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts200_ibi200ms.csv",
+      "rows": 79
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts200_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts200_ibi400ms.csv",
+      "rows": 49
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts200_ibi500ms.csv",
+      "rows": 80
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts400_ibi200ms.csv",
+      "rows": 80
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts400_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att3_rate8000_pkts400_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts100_ibi200ms.csv",
+      "rows": 54
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts100_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts100_ibi500ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts200_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts200_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts200_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts400_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts400_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate1000_pkts400_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts100_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts100_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts200_ibi200ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts200_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts200_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts400_ibi200ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts400_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate3000_pkts400_ibi500ms.csv",
+      "rows": 80
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts100_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts100_ibi300ms.csv",
+      "rows": 68
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts100_ibi400ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts100_ibi500ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts200_ibi200ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts200_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts200_ibi400ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts200_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts400_ibi200ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts400_ibi300ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts400_ibi400ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate5000_pkts400_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts100_ibi200ms.csv",
+      "rows": 79
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts100_ibi300ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts100_ibi400ms.csv",
+      "rows": 90
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts100_ibi500ms.csv",
+      "rows": 70
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts200_ibi200ms.csv",
+      "rows": 50
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts200_ibi300ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts200_ibi400ms.csv",
+      "rows": 79
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts200_ibi500ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts400_ibi200ms.csv",
+      "rows": 59
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts400_ibi300ms.csv",
+      "rows": 60
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts400_ibi400ms.csv",
+      "rows": 69
+    },
+    {
+      "name": "dataset_att4_rate8000_pkts400_ibi500ms.csv",
+      "rows": 79
+    }
+  ],
+  "aggregate": {
+    "rows": 12535,
+    "unique_experiment_ids": 192,
+    "negative_elapsed_rows": 1483,
+    "elapsed_over_60_rows": 543,
+    "throughput_over_100_rows": 1426,
+    "throughput_min": 29.3266,
+    "throughput_max": 134.0843,
+    "warnings": [
+      "Legacy cwnd_segments is not accepted as cwnd_bytes without remeasurement.",
+      "Legacy pkt_loss_pct is retransmission-derived and is not accepted as measured packet loss.",
+      "Legacy rows are audit evidence only; they are not silently converted into canonical data."
+    ]
+  }
+}
