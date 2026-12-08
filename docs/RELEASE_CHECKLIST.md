@@ -8,8 +8,8 @@ been archived.
 
 | Item | Location | Status |
 |---|---|---|
-| V6 cell matrix, 166 cells | `configs/v6_cell_matrix_DRAFT.csv` | Present. The filename is historical; its content is the collection matrix used by the runners. |
-| V6 run matrix, 1,660 runs | `configs/v6_run_matrix_DRAFT.csv` | Present. It maps run ID, condition, repetition, seed, and RNG streams. |
+| V6 cell matrix, 166 cells | `configs/v6_cell_matrix.csv` | Present; frozen as the realized collection design. |
+| V6 run matrix, 1,660 runs | `configs/v6_run_matrix.csv` | Present; maps run ID, condition, repetition, seed, and RNG streams. |
 | ns-3 simulator and runner | `ns3/`, `scripts/run_ns3_v6*.py`, `ns3-v6.ps1` | Present. |
 | Dataset validation and collection audit | `src/lddos_research/`, `scripts/audit_ns3_batch.py`, `scripts/audit_stage2_deep.py` | Present. |
 | Leakage-aware preprocessing and windowing | `notebooks/v2_5/preprocess.py`, `src/lddos_research/` | Present. |
@@ -32,13 +32,15 @@ and run summaries. The combined corpus contains all 1,660 runs and is checksumme
 |---|---|---|
 | Per-run canonical CSV export | Not present as separate files. It was deliberately removed after the combined files were verified. | Reconstruct it from each combined CSV by `run_id`, then include it in the Zenodo archive or document the combined corpus as the authoritative format. |
 | One public corpus archive | Not assembled. | Upload the combined data, event CSVs, run summaries, and an SHA-256 manifest to one versioned Zenodo record. |
-| Main and cross-phase split manifests | Recovered locally in `prep_*/run_splits.csv`. Their hashes match the retained analysis manifest. | Include the four `prep_*` folders in the Zenodo analysis-results archive. |
+| Main and cross-phase split manifests | Main split recovered in `prep_main/run_splits.csv`; cross-phase manifests retained in the corresponding `prep_*` folders. | Keep the manifests with the analysis results. The main split assigns complete conditions to partitions (118 train, 24 validation, 24 test). |
 | Saved predictions and per-run metric files | Recovered locally in the four authoritative `results_*` folders. Their summaries and condition errors match the retained analysis manifest. | Include those folders in the Zenodo analysis-results archive. |
 | Training-only scaler states | Recovered in each `prep_*/meta.json` as feature/target scaling parameters. | Include the four `prep_*` folders and document that scaler states are stored in metadata. |
 | Complete locked environment | Recovered as `environment_pip_freeze.txt`. | Include it in the Zenodo analysis-results archive. |
 | Software/data licence | Not selected. | Choose the intended licences before publication. MIT for code and CC BY 4.0 for data are possible choices, but the project owner must make that legal decision. |
 
 ## Known analysis environment evidence
+
+The main forecasting split manifest reports `split_mode: condition`, 1,180 training runs, 240 validation runs, and 240 test runs. The 24 test conditions are disjoint from training and validation conditions. This confirms the split protocol in the archived manifest, not exact source-to-checkpoint replay.
 
 The retained analysis manifest records Python 3.13.16, NumPy 2.1.3, pandas 2.2.3, and SciPy
 1.16.3 for the exploratory statistical analysis. The recovered `environment_pip_freeze.txt`

@@ -4,13 +4,15 @@ Reproducible implementation and analysis materials for **LDDoS-Aware TCP Through
 Using a Hybrid TCN-BiLSTM Framework with Multi-Parameter Congestion Feature Fusion**.
 
 The project uses ns-3 to collect TCP-observable congestion measurements under benign, constant,
-periodic, and aperiodic UDP traffic. The model task is a secondary, run-level-split prediction
-and detection study. Attack-configuration labels are experimental metadata and must not be used
-as model inputs.
+periodic, and aperiodic UDP traffic. The archived primary analysis forecasts receiver goodput
+with complete experimental conditions assigned to train, validation, or test. Its test partition
+contains 24 held-out conditions. Attack-configuration labels are metadata, not model inputs.
+The earlier run-level-split prediction/detection plan is not the protocol used for the manuscript's
+primary forecasting results.
 
 ## Repository layout
 
-- `configs/` — frozen V6 matrices and runnable experiment configuration.
+- `configs/` — frozen-as-executed V6 collection matrices and runnable experiment configuration.
 - `ns3/` — the ns-3 scenario source and build notes.
 - `scripts/` — dataset validation, audit, generation, and training utilities.
 - `src/lddos_research/` — reusable validation, splitting, sequence, baseline, and metric code.
@@ -23,9 +25,10 @@ as model inputs.
 
 ## Final V6 collection
 
-The retained real-data collection contains 1,660 accepted ns-3 runs across the three frozen V6
-stages (4,784,184 rows in the three canonical combined CSVs). Their filenames, row counts, and
-SHA-256 checksums are in [`data/final_v6_manifest.md`](data/final_v6_manifest.md).
+The realized V6 collection contains 1,660 ns-3 runs across 166 conditions (4,784,184 rows in the
+three canonical combined CSVs). Matrix totals and phase counts are summarized in
+[`docs/v6_design.md`](docs/v6_design.md); data filenames, row counts, and SHA-256 checksums are in
+[`data/final_v6_manifest.md`](data/final_v6_manifest.md).
 
 The large CSVs and their detailed evidence are intentionally excluded from Git. Keep them in a
 durable external dataset archive, then restore them at the paths in the manifest before training
@@ -46,12 +49,16 @@ For V6 ns-3 collection under WSL2, use the documented runner from this directory
 .\ns3-v6.ps1 -Ns3Root /home/<user>/src/ns-3.46.1 -Plan
 ```
 
-Review the frozen design in [`docs/v6_design.md`](docs/v6_design.md) before launching a new
-collection. Never merge synthetic smoke data with real ns-3 data in a reported evaluation.
+The realized design and primary condition-held-out split are documented in
+[`docs/v6_design.md`](docs/v6_design.md). The earlier proposal is retained separately as
+[`docs/v6_design_proposal.md`](docs/v6_design_proposal.md). Never merge synthetic smoke data with
+real ns-3 data in a reported evaluation.
 
 ## Scientific safeguards
 
-- Split by complete run before fitting preprocessing or constructing sequences.
+- For the archived primary forecasting analysis, split by complete experimental condition before
+  fitting preprocessing or constructing sequences. The saved `prep_main/run_splits.csv` is the
+  authoritative record.
 - Fit imputers, scalers, thresholds, and calibrators on training/validation runs only.
 - Never construct a sequence across an experiment boundary.
 - Use measured timestamps and achieved traffic rate as evidence, not requested configuration.
