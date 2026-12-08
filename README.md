@@ -72,18 +72,23 @@ real ns-3 data in a reported evaluation.
 Read [`docs/GIT_UPLOAD.md`](docs/GIT_UPLOAD.md) before the first push. It explains exactly which
 materials are versioned and why the 1.9 GB final dataset must be stored separately.
 
-Read [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md) before creating a public dataset
-record. It records the recovered corpus and model artefacts and the few remaining release gates.
+See [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md) for the verified contents of the
+published Zenodo v1.0.0 archives and the source-to-checkpoint replay limitation.
 
 For the verified Stage 1--3 collection source and exact Zenodo transfer contents, use
 [`docs/ZENODO_TRANSFER.md`](docs/ZENODO_TRANSFER.md).
 
 ## Archived data and results
 
-The versioned V6 ns-3 collection and recovered model-analysis artefacts are publicly archived at
-[Zenodo record 24116528](https://doi.org/10.5281/zenodo.24116528). The record contains the
-checksummed corpus, event evidence, split manifests, scaler metadata, predictions, per-run
-metrics, checkpoints, and captured Python environment used for the archived analysis.
+The V6 collection and model-analysis artifacts are publicly archived in two files at
+[Zenodo record 24116528](https://doi.org/10.5281/zenodo.24116528). The collection archive contains
+the combined stage CSVs, event evidence, run summaries, matrices, and checksums. The analysis
+archive contains split manifests, prepared analysis datasets and scaler metadata, checkpoints,
+predictions, per-run metrics, artifact hashes, and the captured environment. Both v1.0.0 archives
+also contain older README/checklist text and matrix filenames marked `DRAFT`; these embedded
+documents are stale and are superseded by the current GitHub documentation. Exact source snapshots
+matching the primary run's recorded hashes are not included, so exact source-to-checkpoint replay
+is not established. See [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md) for the inventory.
 
 Source code and documentation are maintained at
 [DarshanSubbaraj/lddos-tcp-throughput-prediction](https://github.com/DarshanSubbaraj/lddos-tcp-throughput-prediction).
