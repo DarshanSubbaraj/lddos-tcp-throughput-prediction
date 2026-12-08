@@ -6,9 +6,9 @@ Using a Hybrid TCN-BiLSTM Framework with Multi-Parameter Congestion Feature Fusi
 The project uses ns-3 to collect TCP-observable congestion measurements under benign, constant,
 periodic, and aperiodic UDP traffic. The archived primary analysis forecasts receiver goodput
 with complete experimental conditions assigned to train, validation, or test. Its test partition
-contains 24 held-out conditions. Attack-configuration labels are metadata, not model inputs.
-The earlier run-level-split prediction/detection plan is not the protocol used for the manuscript's
-primary forecasting results.
+contains 24 held-out conditions. Attack-configuration labels are metadata, not model inputs. This
+repository describes condition-held-out forecasting and controlled transport analysis; it does not
+present the manuscript's work as an attack-detection evaluation.
 
 ## Repository layout
 
